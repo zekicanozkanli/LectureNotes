@@ -2,7 +2,7 @@
 > [!ex] [Exercise 78 (Balls for Three Plane Metrics)](Exercise%2078%20%28Balls%20for%20Three%20Plane%20Metrics%29.md): Let $d,d',d''$ be the Euclidean, maximum, and taxicab metrics on $\mathbb{R}^{2}$, and let $\varepsilon>0$. Determine $S_d(0,\varepsilon)$, $S_{d'}(0,\varepsilon)$, and $S_{d''}(0,\varepsilon)$.
 
 ###### Solution.
-> [!sol] *Solution.* For the Euclidean metric, $S_d(0,\varepsilon)=\{y\in\mathbb{R}^{2}\mid d(0,y)<\varepsilon\}=\{(y_1,y_2)\mid y_1^2+y_2^2<\varepsilon^2\}$, the open disc of radius $\varepsilon$. 
+> [!pf] *Solution.* For the Euclidean metric, $S_d(0,\varepsilon)=\{y\in\mathbb{R}^{2}\mid d(0,y)<\varepsilon\}=\{(y_1,y_2)\mid y_1^2+y_2^2<\varepsilon^2\}$, the open disc of radius $\varepsilon$. 
 >
 > ![Supplied lecture diagram](../_attachments/figures/W6L3-06.png)
 >
