@@ -2,7 +2,7 @@
 > [!ex] [Exercise 88 (Relative Operations on Half-Open Intervals)](Exercise%2088%20%28Relative%20Operations%20on%20Half-Open%20Intervals%29.md): In the usual real line, let $Y=[1,4)$ and $A=[1,2)\cup[3,4)$. Find $\operatorname{int}_Y(A)$ and $\operatorname{cl}_Y(A)$ using both the largest-open/smallest-closed characterization and the formulas in [Theorem 31 (Closure and Interior in Subspaces)](../Theorem%2031%20%28Closure%20and%20Interior%20in%20Subspaces%29.md).
 
 ###### Solution.
-> [!sol] *Solution.* First use relative open and closed sets. The relative open intervals $[1,b)$, $(a,b)$, and $(a,4)$, together with their unions, give $\operatorname{int}_Y(A)=[1,2)\cup(3,4)$. The relative closed intervals $[1,b]$, $[a,b]$, and $[a,4)$ give $\operatorname{cl}_Y(A)=[1,2]\cup[3,4)$. 
+> [!pf] *Solution.* First use relative open and closed sets. The relative open intervals $[1,b)$, $(a,b)$, and $(a,4)$, together with their unions, give $\operatorname{int}_Y(A)=[1,2)\cup(3,4)$. The relative closed intervals $[1,b]$, $[a,b]$, and $[a,4)$ give $\operatorname{cl}_Y(A)=[1,2]\cup[3,4)$. 
 >
 > ![Supplied lecture diagram](../_attachments/figures/W8L1-02.png)
 >

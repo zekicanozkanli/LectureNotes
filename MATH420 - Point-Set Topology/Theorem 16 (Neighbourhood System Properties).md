@@ -7,6 +7,13 @@
 
 > [!rem] Part (iv) says that every neighbourhood of $x$ contains a neighbourhood of $x$ that is also a neighbourhood of each of its points.
 
+
+> [!rem] To verify property (iv) assuming (iii), fix $N\in\eta(x)$ and put $S_N=\{y\in X\mid N\in\eta(y)\}$. Then
+> $$
+> (\exists M\in\eta(x):\ M\subseteq S_N)\iff S_N\in\eta(x).
+> $$
+> The forward implication follows from (iii); for the converse, take $M=S_N$. Thus, instead of constructing an arbitrary witness $M$, it suffices to determine whether $S_N\in\eta(x)$.
+
 ###### Proof.
 > [!pf] *Proof.* For (i), choose $U\in\mathcal{T}$ with $x\in U\subseteq N$; then $x\in N$. For (ii), choose open $U_1,U_2$ with $x\in U_i\subseteq N_i$. Then $x\in U_1\cap U_2\subseteq N_1\cap N_2$, and $U_1\cap U_2$ is open, so $N_1\cap N_2\in\eta(x)$. For (iii), choose open $U$ with $x\in U\subseteq N$. Since $N\subseteq N'$, $x\in U\subseteq N'$, so $N'\in\eta(x)$. For (iv), choose open $U$ with $x\in U\subseteq N$ and set $M=U$. Then $M\in\eta(x)$. For each $y\in M$, the open set $M$ satisfies $y\in M\subseteq M$, so $M\in\eta(y)$. By (iii), $N\in\eta(y)$.$\blacksquare$
 
