@@ -19,6 +19,8 @@ The top $X\times\{1\}$ of $X\times I$ is *pinched to a single point*, which beco
 >
 > ![Supplied cone diagram](_attachments/figures/W9L3-240.png)
 
+> [!eg] Ex. 3: The cylinder quotient obtained by collapsing $S^1\times\{1\}$ is the cone construction $CS^1$; the requested geometric description and homeomorphic model in $\mathbb{R}^3$ are {unresolved} (see [Exercise 109 (Collapsing a Cylinder End)](Exercises/Exercise%20109%20%28Collapsing%20a%20Cylinder%20End%29.md)).
+
 ###### Dependencies.
 - [Definition 01 (Topological Space)](Definition%2001%20%28Topological%20Space%29.md)
 - [Theorem 28 (Subspace Topology)](Theorem%2028%20%28Subspace%20Topology%29.md)
@@ -34,5 +36,7 @@ The top $X\times\{1\}$ of $X\times I$ is *pinched to a single point*, which beco
 [3] [420-Week 9-Lecture 3 photograph](_attachments/420-Week%209-Lecture%203/WhatsApp%20Image%202026-11-26%20at%2019.25.18%20%281%29.jpeg) (p. 238).
 [4] [420-Week 9-Lecture 3 photograph](_attachments/420-Week%209-Lecture%203/WhatsApp%20Image%202026-11-26%20at%2019.25.18.jpeg) (p. 239).
 [5] [420-Week 9-Lecture 3 photograph](_attachments/420-Week%209-Lecture%203/WhatsApp%20Image%202026-11-26%20at%2019.25.15%20%283%29.jpeg) (p. 240).
+
+[6] [420-Exercise Set 4.pdf](_attachments/420-Exercise%20Set%204.pdf) (pp. 2 (2)).
 
 #mathematics #point-set-topology #definition

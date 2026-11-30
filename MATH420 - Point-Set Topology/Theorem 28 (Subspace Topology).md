@@ -8,6 +8,8 @@
 
 > [!eg] Ex. 2: The usual real topology induces the discrete topology on $\mathbb{N}$ (see [Exercise 85 (Natural Numbers as Discrete Subspace)](Exercises/Exercise%2085%20%28Natural%20Numbers%20as%20Discrete%20Subspace%29.md)).
 
+> [!eg] Ex. 3: A subspace of a subspace of $X$ is itself a subspace of $X$ (see [Exercise 106 (Transitivity of Subspaces)](Exercises/Exercise%20106%20%28Transitivity%20of%20Subspaces%29.md)).
+
 ###### Proof.
 > [!pf] *Proof.* The supplied finite-intersection calculation is $A_1\cap A_2=(U_1\cap Y)\cap(U_2\cap Y)=(U_1\cap U_2)\cap Y\in\mathcal{T}_Y$. For arbitrary unions, let $A_i\in\mathcal{T}_Y$ and choose $U_i\in\mathcal{T}$ with $A_i=U_i\cap Y$. Since $\bigcup_iU_i\in\mathcal{T}$, $\bigcup_iA_i=\bigcup_i(U_i\cap Y)=(\bigcup_iU_i)\cap Y\in\mathcal{T}_Y$. These are the supplied parts of the topology verification.$\blacksquare$
 
@@ -19,5 +21,7 @@
 [1] Talu (2026 Fall) *Lecture*.
 [2] [420-Week 7-Lecture 2.pdf](_attachments/420-Week%207-Lecture%202.pdf) (pp. 169 (10)).
 [3] [420-Week 7-Lecture 3.pdf](_attachments/420-Week%207-Lecture%203.pdf) (pp. 173 (1), 174 (2)).
+
+[4] [420-Exercise Set 4.pdf](_attachments/420-Exercise%20Set%204.pdf) (pp. unnumbered (1)).
 
 #mathematics #point-set-topology #theorem

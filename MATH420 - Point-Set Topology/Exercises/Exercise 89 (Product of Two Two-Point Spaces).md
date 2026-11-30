@@ -2,7 +2,7 @@
 > [!ex] [Exercise 89 (Product of Two Two-Point Spaces)](Exercise%2089%20%28Product%20of%20Two%20Two-Point%20Spaces%29.md): Let $X=\{a,b\}$, $\mathcal{T}=\{\emptyset,\{a\},X\}$, $Y=\{1,2\}$, and $\mathcal{V}=\{\emptyset,\{2\},Y\}$. Find the product topology on $X\times Y$.
 
 ###### Solution.
-> [!sol] *Solution.* The product set is $X\times Y=\{(a,1),(a,2),(b,1),(b,2)\}$. By [Theorem 33 (Product Topology)](../Theorem%2033%20%28Product%20Topology%29.md), the rectangular basis is $\mathcal{B}=\{U\times V\mid U\in\mathcal{T},\ V\in\mathcal{V}\}$. The nonempty rectangular basis elements are:
+> [!pf] *Solution.* The product set is $X\times Y=\{(a,1),(a,2),(b,1),(b,2)\}$. By [Theorem 33 (Product Topology)](../Theorem%2033%20%28Product%20Topology%29.md), the rectangular basis is $\mathcal{B}=\{U\times V\mid U\in\mathcal{T},\ V\in\mathcal{V}\}$. The nonempty rectangular basis elements are:
 >
 > | $U\in\mathcal{T}$ | $V\in\mathcal{V}$ | $U\times V$ |
 > | --- | --- | --- |

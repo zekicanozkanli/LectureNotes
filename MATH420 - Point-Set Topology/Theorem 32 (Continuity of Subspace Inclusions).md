@@ -15,8 +15,12 @@
 - [Theorem 28 (Subspace Topology)](Theorem%2028%20%28Subspace%20Topology%29.md)
 - [0-Preliminaries](0-Preliminaries.md)
 
+- [Definition 43 (Topological Embeddings)](Definition%2043%20%28Topological%20Embeddings%29.md)
+
 ###### References.
 [1] Talu (2026 Fall) *Lecture*.
 [2] [420-Week 8-Lecture 1.pdf](_attachments/420-Week%208-Lecture%201.pdf) (pp. 184 (4), 185 (5)).
+
+[3] [420-Exercise Set 4.pdf](_attachments/420-Exercise%20Set%204.pdf) (pp. 2 (2)).
 
 #mathematics #point-set-topology #theorem

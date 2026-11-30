@@ -19,6 +19,12 @@ Ex. 0: Örneğin \(\mathbb R\)’de \(|t|\le 1\) koşulunu sağlayan noktalar \(
 
 > [!eg] Ex. 4: In the cofinite topology, the neighbourhoods of $x$ are exactly the cofinite open sets containing $x$ (see [Exercise 77 (Neighbourhoods in Cofinite Spaces)](Exercises/Exercise%2077%20%28Neighbourhoods%20in%20Cofinite%20Spaces%29.md)).
 
+> [!eg] Ex. 5: For the particular point topology on $\mathbb{R}$ with included point $0$, the requested descriptions of $\eta(0)$ and $\eta(x)$ for $x\ne0$ are {unresolved} (see [Exercise 103 (Neighbourhoods in Particular Point Topology)](Exercises/Exercise%20103%20%28Neighbourhoods%20in%20Particular%20Point%20Topology%29.md)).
+
+> [!eg] Ex. 6: For the usual real topology, membership of $(0,2]$, $(0,1]$, $[1,2)$, and $(1,3]$ in $\eta(1)$ is {unresolved} (see [Exercise 104 (Interval Neighbourhoods of One)](Exercises/Exercise%20104%20%28Interval%20Neighbourhoods%20of%20One%29.md)).
+
+> [!eg] Ex. 7: For $x\in Y\subseteq X$ with the subspace topology, $\eta_Y(x)=\{N\cap Y\mid N\in\eta_X(x)\}$ (see [Exercise 105 (Subspace Exterior Boundary and Neighbourhoods)](Exercises/Exercise%20105%20%28Subspace%20Exterior%20Boundary%20and%20Neighbourhoods%29.md)).
+
 ###### Dependencies.
 - [Definition 01 (Topological Space)](Definition%2001%20(Topological%20Space).md)
 - [Definition 16 (Interior)](Definition%2016%20%28Interior%29.md)
@@ -28,5 +34,7 @@ Ex. 0: Örneğin \(\mathbb R\)’de \(|t|\le 1\) koşulunu sağlayan noktalar \(
 [2] [420-Week 5-Lecture 1.pdf](_attachments/420-Week%205-Lecture%201.pdf) (pp. 122 (15)).
 [3] [420-Week 6-Lecture 1.pdf](_attachments/420-Week%206-Lecture%201.pdf) (pp. 122 (1), 123 (2)).
 [4] [420-Week 6-Lecture 2.pdf](_attachments/420-Week%206-Lecture%202.pdf) (pp. 131 (1), 132 (2), 133 (3), 136 (6)).
+
+[5] [420-Exercise Set 4.pdf](_attachments/420-Exercise%20Set%204.pdf) (pp. unnumbered (1)).
 
 #mathematics #point-set-topology #definition

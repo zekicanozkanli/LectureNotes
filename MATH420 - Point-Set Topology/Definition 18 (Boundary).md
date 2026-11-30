@@ -8,6 +8,10 @@
 
 > [!eg] Ex. 2: In the four-point example, $\partial A=\{a,b,c\}$ while $\partial\overline A=\emptyset$ (see [[Exercise 64 (Closure in a Four-Point Space)]]).
 
+> [!eg] Ex. 3: The requested formula for $\partial_Y(A)$ in a subspace is {unresolved} (see [Exercise 105 (Subspace Exterior Boundary and Neighbourhoods)](Exercises/Exercise%20105%20%28Subspace%20Exterior%20Boundary%20and%20Neighbourhoods%29.md)).
+
+> [!eg] Ex. 4: For $A\subseteq X$ and $B\subseteq Y$ in a product space, $\partial(A\times B)=(\partial A\times\overline{B})\cup(\overline{A}\times\partial B)$ (see [Exercise 107 (Boundary of a Product)](Exercises/Exercise%20107%20%28Boundary%20of%20a%20Product%29.md)).
+
 ###### Proof.
 > [!pf] *Proof.* For the complement identity, $\partial(X\setminus A)=X\setminus((X\setminus A)^\circ\cup\operatorname{ext}(X\setminus A))=X\setminus(\operatorname{ext}(A)\cup A^\circ)=\partial A$.$\blacksquare$
 
@@ -23,5 +27,7 @@
 [2] [[_attachments/420-Week 4-Lecture 1.pdf]] (pp. 91 (11), 92 (12)).
 [3] [[_attachments/420-Week 4-Lecture 2.pdf]] (pp. 92 (1), 94 (3)).
 [4] [[_attachments/420-Week 4-Lecture 3.pdf]] (pp. 103 (5), 104 (6)).
+
+[5] [420-Exercise Set 4.pdf](_attachments/420-Exercise%20Set%204.pdf) (pp. unnumbered (1)).
 
 #mathematics #point-set-topology #definition
