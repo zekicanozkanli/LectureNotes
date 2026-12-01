@@ -8,6 +8,8 @@
 
 > [!eg] Ex. 3: The torus is the product $S^1\times S^1$ of two unit circles (see [Exercise 98 (Torus from the Unit Square)](Exercises/Exercise%2098%20%28Torus%20from%20the%20Unit%20Square%29.md)).
 
+> [!eg] Ex. 4: The one-sided sets $D_r(x,y)$ in [Exercise 111 (One-Sided Product Neighbourhoods)](Exercises/Exercise%20111%20%28One-Sided%20Product%20Neighbourhoods%29.md) generate the neighbourhood systems of $\mathcal{U}\times\mathcal{T}_{\mathrm{up}}$.
+
 ###### Proof.
 > [!pf] *Proof.* Because $X\times Y\in\mathcal{B}$, the members of $\mathcal{B}$ cover $X\times Y$. If $(x,y)\in(U_1\times V_1)\cap(U_2\times V_2)$, then $(U_1\times V_1)\cap(U_2\times V_2)=(U_1\cap U_2)\times(V_1\cap V_2)\in\mathcal{B}$ and contains $(x,y)$. Thus the conditions in [Theorem 04 (Conditions For A Collection To Form A Basis)](Theorem%2004%20(Conditions%20For%20A%20Collection%20To%20Form%20A%20Basis).md) hold.$\blacksquare$
 

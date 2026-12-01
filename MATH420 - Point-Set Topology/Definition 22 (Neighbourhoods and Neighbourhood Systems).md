@@ -8,6 +8,8 @@
 
 > [!rem] For a point $x\in X$, write $\eta(x)=\eta(\{x\})=\{N\subseteq X\mid x\in U\subseteq N\text{ for some }U\in\mathcal{T}\}$. Thus $N\in\eta(x)$ if and only if $x\in N^\circ$.
 
+Also, when the topology is not defined, we cant use the formulation $N^* = int(N)$. Instead, 
+![[Pasted image 20261201182659.png]]
 ###### Examples.
 > [!eg] Ex. 3: For the five-point example, $\eta(c)=\{\{a,c,d\},\{a,b,c,d\},\{a,c,d,e\},X\}$ and $\eta(e)=\{\{a,b,e\},\{a,b,c,e\},\{a,b,d,e\},X\}$ (see [Exercise 72 (Neighbourhoods in a Five-Point Space)](Exercises/Exercise%2072%20%28Neighbourhoods%20in%20a%20Five-Point%20Space%29.md)).
 
