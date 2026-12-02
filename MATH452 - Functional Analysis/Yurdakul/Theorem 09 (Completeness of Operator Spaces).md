@@ -20,9 +20,9 @@
 
 ###### References.
 [1] Yurdakul (2026 Fall) *Lecture* (Week 9, Lecture 2, blackboard photographs).  
-[2] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.33%20%284%29.jpeg)  
-[3] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.33%20%282%29.jpeg)  
-[4] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.33%20%283%29.jpeg)  
-[5] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.33%20%281%29.jpeg)
+[2] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.33%20(4).jpeg)  
+[3] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.33%20(2).jpeg)  
+[4] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.33%20(3).jpeg)  
+[5] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.33%20(1).jpeg)
 
 #mathematics #functional-analysis #theorem

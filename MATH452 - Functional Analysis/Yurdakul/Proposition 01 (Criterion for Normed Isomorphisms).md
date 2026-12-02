@@ -18,8 +18,8 @@
 
 ###### References.
 [1] Yurdakul (2026 Fall) *Lecture* (Week 9, Lecture 2, blackboard photographs).  
-[2] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.33.jpeg)  
-[3] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.32%20%281%29.jpeg)  
-[4] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.32.jpeg)
+[2] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.33.jpeg)  
+[3] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.32%20(1).jpeg)  
+[4] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.32.jpeg)
 
 #mathematics #functional-analysis #proposition

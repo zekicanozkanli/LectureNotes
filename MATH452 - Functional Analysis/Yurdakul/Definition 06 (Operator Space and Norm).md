@@ -13,6 +13,6 @@
 
 ###### References.
 [1] Yurdakul (2026 Fall) *Lecture* (Week 8, Lecture 1, handwritten p. 3).  
-[2] [Blackboard photograph](452-Week9-Lecture2/WhatsApp%20Image%202026-11-26%20at%2019.27.33%20%285%29.jpeg)
+[2] [Blackboard photograph](WhatsApp%20Image%202026-11-26%20at%2019.27.33%20(5).jpeg)
 
 #mathematics #functional-analysis #definition
