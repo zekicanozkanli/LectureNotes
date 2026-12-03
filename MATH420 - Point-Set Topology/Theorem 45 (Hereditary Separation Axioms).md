@@ -18,4 +18,6 @@
 [1] Talu (2026 Fall) *Lecture*.
 [2] [420-Week 9-Lecture 3 photograph](_attachments/420-Week%209-Lecture%203/WhatsApp%20Image%202026-11-26%20at%2019.25.15.jpeg) (p. 249).
 
+[3] [420-Week 10-Lecture 1.pdf](_attachments/420-Week%2010-Lecture%201.pdf) (pp. 249 (3)).
+
 #mathematics #point-set-topology #theorem

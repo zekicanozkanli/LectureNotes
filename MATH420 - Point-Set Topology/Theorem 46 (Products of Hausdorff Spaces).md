@@ -19,4 +19,6 @@
 [3] [420-Week 9-Lecture 3 photograph](_attachments/420-Week%209-Lecture%203/WhatsApp%20Image%202026-11-26%20at%2019.25.14%20%281%29.jpeg) (p. 251).
 [4] [420-Week 9-Lecture 3 photograph](_attachments/420-Week%209-Lecture%203/WhatsApp%20Image%202026-11-26%20at%2019.25.14%20%282%29.jpeg) (p. 252).
 
+[5] [420-Week 10-Lecture 1.pdf](_attachments/420-Week%2010-Lecture%201.pdf) (pp. 250 (4), 251 (5), 252 (6)).
+
 #mathematics #point-set-topology #theorem
