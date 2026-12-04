@@ -6,6 +6,24 @@
 
 > [!rem] The relation $f\sim g$ meaning equality almost everywhere is an equivalence relation on $L(X,\mathcal{A},\mu)$, and the integral is constant on its classes. The function $d(f,g)=\int|f-g|\,d\mu$ is symmetric and satisfies $d(f,g)\le d(f,h)+d(h,g)$ by the integral triangle inequality, but can vanish for distinct functions. It vanishes exactly when $f=g$ almost everywhere, and thus gives a metric on the quotient $L(X,\mathcal{A},\mu)/\sim$.
 
+> [!rem] Almost-everywhere equality for a Dirac measure. Let $X=[0,1]$ with its Borel $\sigma$-algebra, and let $f(x)=x^2$ and $g(x)=x^3$. The Dirac measure at $0$ is given by
+>
+> $$
+> \delta_0(E)=
+> \begin{cases}
+> 1,&0\in E,\\
+> 0,&0\notin E
+> \end{cases}
+> $$
+>
+> for every Borel set $E\subseteq X$. Both functions are continuous and bounded by $1$, hence integrable with respect to $\delta_0$. Since $x^2=x^3$ exactly when $x^2(1-x)=0$, their disagreement set is $(0,1)$. Therefore
+>
+> $$
+> \delta_0(\{x\in X:f(x)\ne g(x)\})=\delta_0((0,1))=0,
+> $$
+>
+> so $f=g$ $\delta_0$-almost everywhere.
+
 ###### Examples.
 > [!eg] Ex. 1: Equality almost everywhere is an equivalence relation. (see [Exercise 57 (Equality Almost Everywhere Is Equivalence)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2057%20%28Equality%20Almost%20Everywhere%20Is%20Equivalence%29.md)).
 

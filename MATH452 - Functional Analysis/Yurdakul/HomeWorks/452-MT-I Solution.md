@@ -1,56 +1,40 @@
 
-### **I)**
-
+### **I)** +
 ###### Recall.
-
 - **Fixed point.** A point $x^*\in X$ is a fixed point of $T:X\to X$ if $T(x^*)=x^*$.
 - **Contraction.** A map $T:X\to X$ on a metric space $(X,d)$ is a contraction if there is a single constant $q\in[0,1)$ such that $d(T(x),T(y))\leq q\,d(x,y)$ for all $x,y\in X$.
 - **Completeness of closed intervals.** Every closed interval in $\mathbb{R}$ is complete with respect to $d(x,y)=|x-y|$.
-- **Trigonometric facts.** For real $t$, $|\cos t|\leq1$ and $(\cos t)'=-\sin t$. Cosine is decreasing on $[0,\pi/2]$, has $\cos 0=1$, and is positive on $(-\pi/2,\pi/2)$. Sine is increasing on $[0,\pi/2]$, with $\sin 0=0$ and $\sin(\pi/2)=1$.
-- **Mean Value Theorem.** If $f$ is continuous on $[x,y]$ and differentiable on $(x,y)$, then $f(y)-f(x)=f'(c)(y-x)$ for some $c\in(x,y)$.
-- [Banach Fixed-Point Theorem](../Theorem%2001%20%28Banach%20Fixed-Point%20Theorem%29.md). A contraction $T:X\to X$ with constant $q<1$ on a nonempty complete metric space $(X,d)$ has a unique fixed point $x^*$. For any $x_{0}\in X$, the successive approximations $x_{n+1}=T(x_{n})$ converge to $x^*$ and satisfy
-
-  $$
-  d(x_{n},x^*)\leq\frac{q^{n}}{1-q}\,d(x_{1},x_{0}).
-  $$
-
-- **Geometric decay.** If $0\leq q<1$, then $q^{n}\to0$ as $n\to\infty$.
-
+- **Banach Fixed-Point Theorem.** A contraction $T:X\to X$ with constant $q<1$ on a nonempty complete metric space $(X,d)$ has a unique fixed point $x^*$. For any $x_{0}\in X$, the successive approximations $x_{n+1}=T(x_{n})$ converge to $x^*$ and satisfy  $$ d(x_{n},x^*)\leq\frac{q^{n}}{1-q}\,d(x_{1},x_{0}).$$
 ###### Proof.
-Let $T: [0,1] \to [0,1]$ be defined by $T(x)=\cos x.$ Since $\cos(x)$ is decreasing on $[0,\pi/2]$, we have
-$0=\cos(\pi/2)<\cos 1\leq T(x)\leq\cos 0=1.$ Thus $T$ is a self-map of the complete metric space $[0,1].$ with the usual distance. Since sine is increasing on $[0,\pi/2]$, for each $t\in[0,1]$ we have $|T'(t)|=\sin t\leq\sin 1<1$. For $x<y$ in $[0,1]$, the Mean Value Theorem gives some $c\in(x,y)$ with
-
+**Existence and uniqueness on $[0,1]$.** Define $T : [0,1] \to \mathbb R$ by  $T(x)=\cos x$. Since cosine is strictly decreasing on $[0,\pi/2]$ and $1<\pi/2$, for every $x\in[0,1]$ we have
+$$
+0=\cos(\pi/2)<\cos 1\leq T(x)\leq\cos 0=1.
+$$
+Thus $T$ maps $[0,1]$ into itself. This interval is complete under the usual metric $d(x,y)=|x-y|.$ Since sine is strictly increasing on $[0,\pi/2]$, for every $t\in[0,1]$ we have $|T'(t)|=\sin t\leq\sin 1<1$. For $x<y$ in $[0,1]$, the Mean Value Theorem gives $c\in(x,y)$ such that
 $$
 |T(y)-T(x)|=|T'(c)|\,|y-x|\leq(\sin 1)|y-x|.
 $$
+Hence $T$ is a contraction with constant $q=\sin 1$. The Banach Fixed-Point Theorem gives a unique $x^*\in[0,1] \subset [0, \frac{\pi}{2}]$ such that $T(x^*)=x^*$. $\blacksquare$
 
-The inequality is symmetric in $x$ and $y$ and holds with equality when $x=y$. Hence the same constant $q=\sin 1<1$ works for every pair in $[0,1]$, so $T$ is a contraction. The [Banach Fixed-Point Theorem](../Theorem%2001%20%28Banach%20Fixed-Point%20Theorem%29.md) gives a unique $x^*\in[0,1]$ with $T(x^*)=x^*$. Since $[0,1]\subseteq[0,\pi/2]$, the solution lies in the required interval.
+**Uniqueness in $\mathbb{R}$.** If $x=\cos x$, then $|x|=|\cos x|\leq1$. Since $[-1,1]\subset(-\pi/2,\pi/2)$, we have $\cos x>0$, so $x>0$. Therefore every real solution lies in $[0,1]$ and must equal $x^*$. $\blacksquare$
 
-**Check uniqueness over $\mathbb{R}$.** If $x=\cos x$, then $|x|=|\cos x|\leq1$. Since $[-1,1]\subset(-\pi/2,\pi/2)$, we have $\cos x>0$, and the equation gives $x>0$. Thus every real solution belongs to $[0,1]$, where the fixed point is unique.
-
-**Approximate the solution.** Take $x_{0}=1$ and compute $x_{n+1}=\cos x_{n}$ for $n\geq0$. The first iterates are $x_{1}\approx0.540302$, $x_{2}\approx0.857553$, and $x_{3}\approx0.654290$. By Banach’s theorem the iterates converge, and substituting $q=\sin 1$ and $|x_{1}-x_{0}|=1-\cos 1$ gives
-
+**Successive approximation.** Take $x_{0}=1$ and define $x_{n+1}=\cos x_{n}$ for $n\geq0$. The first iterates are $x_{1}\approx0.5403$, $x_{2}\approx0.8576$, and $x_{3}\approx0.6543$. By the Banach Fixed-Point Theorem, $x_{n}\to x^*$. Substituting $q=\sin 1$ and $|x_{1}-x_{0}|=1-\cos 1$ into its error estimate gives
 $$
-|x_{n}-x^*|\leq\frac{(\sin 1)^{n}}{1-\sin 1}(1-\cos 1).
+|x_{n}-x^*|\leq\frac{1-\cos 1}{1-\sin 1}(\sin 1)^{n} \lt 2.9 (\sin1)^n.
 $$
+Since the right-hand side tends to zero, for any prescribed tolerance $\varepsilon>0$ we can choose $n$ so that the error bound is less than $\varepsilon$. For example, choosing $n=1331$, we get 
+$$|x_{1331}-x^*|<4.892 \times 10^{-100}.$$
+(Indeed, choose $n=1331.457$ to get the error bound less than $4.52 \times 10^{-100}$ !!!) $\blacksquare$
 
-The right-hand side tends to zero because $\sin 1<1$. For any prescribed tolerance, choose $n$ so that this bound is below it and use $x_{n}$ as the approximation. For example, $x_{160}\approx0.739085133215$ and the bound at $n=160$ is less than $3\times10^{-12}$. Thus $x^*\approx0.7390851332$. $\blacksquare$
-
-### **II)**
-
+### **II)** - ?
 ###### Recall.
-
-- **Supremum norm and uniform convergence.** For $u\in C[0,1]$, $\|u\|_{\infty}=\sup_{t\in[0,1]}|u(t)|$. A family is uniformly bounded if one constant $M$ bounds $|u(t)|$ for every function in the family and every $t$. Uniform convergence to $u$ is equivalent to convergence to $u$ in this norm.
+- **Supremum norm and uniform convergence.** For $u\in C[0,1]$, $\|u\|_{\infty}=\sup_{t\in[0,1]}|u(t)|$. A family is uniformly bounded if there is a single $M\geq0$ with $\|u\|_{\infty}\leq M$ for every $u$ in the family. Uniform convergence to $u$ is equivalent to convergence in the supremum norm.
 - **Continuity and equicontinuity.** A function $u$ is continuous at $x$ if for each $\varepsilon>0$ there is $\delta>0$ such that $|x-y|<\delta$ implies $|u(x)-u(y)|<\varepsilon$. A family is equicontinuous if, for each $x$ and $\varepsilon>0$, the same $\delta$ works for every function in the family. A choice of $\delta$ independent of both $u$ and $x$ gives uniform equicontinuity.
-- **Integral properties.** Continuous functions on closed bounded intervals are Riemann integrable. For $a\leq b\leq c$, $\int_{a}^{c}f=\int_{a}^{b}f+\int_{b}^{c}f$. If $|f(t)|\leq M$ on $[a,b]$, then $\left|\int_{a}^{b}f(t)\,dt\right|\leq\int_{a}^{b}|f(t)|\,dt\leq M(b-a)$.
+- **Riemann integral.** A continuous function on a closed bounded interval is Riemann integrable. For $a\leq b\leq c$, $\int_{a}^{c}f=\int_{a}^{b}f+\int_{b}^{c}f$. If $|f(t)|\leq M$ on $[a,b]$, then $\left|\int_{a}^{b}f(t)\,dt\right|\leq\int_{a}^{b}|f(t)|\,dt\leq M(b-a)$.
 - **Heine–Borel Theorem.** The interval $[0,1]$ is compact.
 - **Arzelà–Ascoli Theorem.** A uniformly bounded and equicontinuous sequence of continuous functions on a compact metric space has a subsequence that converges uniformly to a continuous function.
-
 ###### Proof.
-
-Since $(f_{n})$ is bounded in the supremum norm, choose $M>0$ such that $|f_{n}(t)|\leq M$ for every $n$ and every $t\in[0,1]$.
-
-**Uniform boundedness.** For all $n$ and $x\in[0,1]$, the integral estimate gives
+**Uniform boundedness.** Since $(f_{n})$ is bounded in the supremum norm, there is $M>0$ such that $\|f_{n}\|_{\infty}\leq M$ for every $n$. Hence $|f_{n}(t)|\leq M$ for every $n$ and $t\in[0,1]$. Each $f_{n}$ is continuous, so the integral defining $g_{n}(x)$ exists for every $x\in[0,1]$. The integral estimate gives
 
 $$
 |g_{n}(x)|
@@ -59,9 +43,9 @@ $$
 \leq Mx\leq M.
 $$
 
-This bound is independent of both $n$ and $x$.
+Thus the same constant $M$ bounds every $g_{n}$ on $[0,1]$.
 
-**Continuity and equicontinuity.** For $0\leq x\leq y\leq1$, additivity of the integral gives $g_{n}(y)-g_{n}(x)=\int_{x}^{y}f_{n}(t)\,dt$. Thus
+**Continuity and equicontinuity.** For $0\leq x\leq y\leq1$, additivity of the integral and the bound on $f_{n}$ give
 
 $$
 |g_{n}(y)-g_{n}(x)|
@@ -69,9 +53,9 @@ $$
 \leq M(y-x).
 $$
 
-By symmetry, $|g_{n}(y)-g_{n}(x)|\leq M|y-x|$ for all $x,y$. Given $\varepsilon>0$, take $\delta=\varepsilon/M$. If $|y-x|<\delta$, the bound is less than $\varepsilon$ for every $n$. This proves continuity of each $g_{n}$ and equicontinuity of the family because the same $\delta$ works for every $n$.
+By symmetry, $|g_{n}(y)-g_{n}(x)|\leq M|y-x|$ holds for all $x,y\in[0,1]$. Given $\varepsilon>0$, let $\delta=\varepsilon/M$. Whenever $|y-x|<\delta$, the inequality gives $|g_{n}(y)-g_{n}(x)|<\varepsilon$. For each fixed $n$, this proves continuity of $g_{n}$. Since the same $\delta$ works for every $n$, the family is equicontinuous.
 
-Since $[0,1]$ is compact, Arzelà–Ascoli now gives strictly increasing indices $(n_{k})$ and a continuous function $h$ on $[0,1]$ such that $g_{n_{k}}\to h$ uniformly. $\blacksquare$
+**Uniform convergence of a subsequence.** The interval $[0,1]$ is compact by the Heine–Borel Theorem. Since $(g_{n})$ is a uniformly bounded and equicontinuous sequence of continuous functions on $[0,1]$, the Arzelà–Ascoli Theorem gives a subsequence $(g_{n_{k}})$ and a function $h\in C[0,1]$ such that $\|g_{n_{k}}-h\|_{\infty}\to0$. Thus $(g_{n_{k}})$ converges uniformly to $h$ on $[0,1]$. $\blacksquare$
 
 ### **III)**
 
@@ -82,12 +66,12 @@ Since $[0,1]$ is compact, Arzelà–Ascoli now gives strictly increasing indices
 - **Closed balls and products.** Closed balls in Euclidean space are closed and bounded. If $K$ and $A$ are closed and bounded, then so is $K\times A$ in the product Euclidean space.
 - **Extreme Value Theorem.** A continuous real-valued function on a nonempty compact set attains its minimum and maximum.
 - **Distance and continuity.** The distance from $x$ to a nonempty set $A$ is $\inf_{a\in A}\|x-a\|$. The Euclidean norm satisfies the triangle inequality and is continuous because $|\|u\|-\|v\||\leq\|u-v\|$. Sums and products of continuous functions are continuous, as are quotients with nonzero denominator and compositions with the square root on its domain.
-- **Heine–Cantor Theorem.** Every continuous function on a compact metric space is uniformly continuous.
-- **Squeeze Theorem.** If the two bounds of a real-valued function tend to the same limit, then the function tends to that limit.
+- **Heine–Cantor Theorem.** A continuous function on a compact metric space is uniformly continuous. For each $\varepsilon>0$, one $\delta>0$ works for all pairs of points in its domain.
+- **Squeeze Theorem.** If $u(x)\leq v(x)\leq w(x)$ and both $u(x)$ and $w(x)$ tend to $L$ as $x\to x_{0}$, then $v(x)\to L$.
 
 ###### Proof.
 
-If $A=\varnothing$, the zero function on $\mathbb{R}^{n}$ is a bounded continuous extension. Assume $A\neq\varnothing$. Since $A$ is closed and bounded, Heine–Borel gives compactness. By the Extreme Value Theorem, $g$ attains its minimum $m$ and maximum $M$ on $A$. For each $x\in\mathbb R^{n}$, the same theorem applied to $a\mapsto\|x-a\|$ gives a point $a_{x}\in A$ with
+**Distance to $A$.** If $A=\varnothing$, the zero function on $\mathbb{R}^{n}$ is a bounded continuous extension. Assume $A\neq\varnothing$. Since $A$ is closed and bounded, the Heine–Borel Theorem implies that $A$ is compact. By the Extreme Value Theorem, $g$ attains a minimum $m$ and a maximum $M$ on $A$. For each $x\in\mathbb{R}^{n}$, the function $a\mapsto\|x-a\|$ is continuous on $A$, so it attains a minimum at some $a_{x}\in A$. Set
 
 $$
 d(x):=\min_{a\in A}\|x-a\|=\|x-a_{x}\|.
@@ -100,15 +84,15 @@ d(x)\leq\|x-a_{y}\|\leq\|x-y\|+\|y-a_{y}\|
 =\|x-y\|+d(y).
 $$
 
-Exchanging $x$ and $y$ gives $|d(x)-d(y)|\leq\|x-y\|$, so $d$ is continuous. If $x\in A$, we can choose $a=x$ in the minimum to get $d(x)=0$. Conversely, if $d(x)=0$, then $\|x-a_{x}\|=0$, so $x=a_{x}\in A$.
+Exchanging $x$ and $y$ gives $|d(x)-d(y)|\leq\|x-y\|$, so $d$ is continuous. If $x\in A$, then $0\leq d(x)\leq\|x-x\|=0$. Conversely, if $d(x)=0$, then $\|x-a_{x}\|=0$, so $x=a_{x}\in A$. In particular, $d(x)>0$ for $x\notin A$.
 
-**Construct the extension.** For $x\notin A$ and $a\in A$, define
+**Construction of the extension.** For $x\notin A$ and $a\in A$, define
 
 $$
 \Phi(x,a)=g(a)+\frac{\|x-a\|-d(x)}{\sqrt{d(x)}}.
 $$
 
-The added term is nonnegative and vanishes at a closest point $a_{x}$. For each fixed $x\notin A$, the function $a\mapsto\Phi(x,a)$ is continuous on $A$, so it attains its minimum at some $b_{x}\in A$. Define
+Since $d(x)$ is the minimum of $\|x-a\|$ over $A$, the added term is nonnegative, and it is zero at $a=a_{x}$. For each fixed $x\notin A$, the function $a\mapsto\Phi(x,a)$ is continuous on $A$. The Extreme Value Theorem gives a minimizer $b_{x}\in A$. Define
 
 $$
 \widetilde g(x)=
@@ -118,7 +102,7 @@ g(x), & x\in A,\\[2pt]
 \end{cases}
 $$
 
-**Verify boundedness.** For $x\notin A$, the added term at $b_{x}$ is nonnegative, and evaluating at $a_{x}$ gives an upper bound for the minimum. Hence
+**Boundedness.** For $x\notin A$, the added term at $b_{x}$ is nonnegative. Also, $b_{x}$ minimizes $\Phi(x,\cdot)$, so $\Phi(x,b_{x})\leq\Phi(x,a_{x})$. Hence
 
 $$
 m\leq g(b_{x})\leq\Phi(x,b_{x})=\widetilde g(x)
@@ -127,7 +111,9 @@ $$
 
 On $A$, the bounds $m\leq\widetilde g(x)\leq M$ follow from $\widetilde g(x)=g(x)$. Thus $\widetilde g$ is bounded on $\mathbb{R}^{n}$.
 
-**Verify continuity outside $A$.** Fix $x_{0}\notin A$ and let $K$ be the closed ball centered at $x_{0}$ of radius $d(x_{0})/2$. If $x\in K$, then $d(x)\geq d(x_{0})-\|x-x_{0}\|\geq d(x_{0})/2>0$. The set $K\times A$ is closed and bounded in $\mathbb R^{2n}$, hence compact by Heine–Borel. All terms in $\Phi$ are continuous there and the denominator is positive. By Heine–Cantor, for each $\varepsilon>0$ and for $x\in K$ sufficiently close to $x_{0}$ we have $|\Phi(x,a)-\Phi(x_{0},a)|<\varepsilon$ for every $a\in A$. In particular,
+**Continuity outside $A$.** Fix $x_{0}\notin A$ and let $K$ be the closed ball centered at $x_{0}$ of radius $d(x_{0})/2$. Since $|d(x)-d(x_{0})|\leq\|x-x_{0}\|$, every $x\in K$ satisfies $d(x)\geq d(x_{0})/2>0$. The formula for $\Phi$ is therefore continuous on $K\times A$. This set is closed and bounded in $\mathbb{R}^{2n}$, so it is compact by the Heine–Borel Theorem.
+
+Given $\varepsilon>0$, the Heine–Cantor Theorem gives $\delta>0$, which we may take at most $d(x_{0})/2$, such that $\|x-x_{0}\|<\delta$ implies $|\Phi(x,a)-\Phi(x_{0},a)|<\varepsilon$ for every $a\in A$. The same $\delta$ works for every $a$ because $\Phi$ is uniformly continuous on $K\times A$ and the distance from $(x,a)$ to $(x_{0},a)$ is $\|x-x_{0}\|$. Evaluating at the two minimizers gives
 
 $$
 \begin{aligned}
@@ -142,53 +128,62 @@ $$
 
 These two inequalities give $|\widetilde g(x)-\widetilde g(x_{0})|<\varepsilon$, proving continuity at $x_{0}$.
 
-**Verify continuity on $A$.** Fix $a_{0}\in A$ and let $x\to a_{0}$ with $x\notin A$. Since $d(x)\leq\|x-a_{0}\|$, we have $d(x)\to0$. Also, $\|a_{x}-a_{0}\|\leq d(x)+\|x-a_{0}\|\to0$. The definition of $\Phi$ and the bounds on $\widetilde g$ give the following estimate for the minimizer $b_{x}$.
+**Continuity on $A$.** Fix $a_{0}\in A$ and let $x\to a_{0}$ with $x\notin A$. Since $0<d(x)\leq\|x-a_{0}\|$, we have $d(x)\to0$. The triangle inequality gives $\|a_{x}-a_{0}\|\leq d(x)+\|x-a_{0}\|$, so $a_{x}\to a_{0}$. For the minimizer $b_{x}$, use $\Phi(x,b_{x})=\widetilde g(x)$ together with $m\leq g(b_{x})\leq\widetilde g(x)\leq M$ to obtain
 
 $$
 \begin{aligned}
-\|x-b_{x}\|
+0\leq\|x-b_{x}\|
 &=d(x)+\sqrt{d(x)}\bigl(\widetilde g(x)-g(b_{x})\bigr)\\
 &\leq d(x)+(M-m)\sqrt{d(x)}
 \longrightarrow0.
 \end{aligned}
 $$
 
-The triangle inequality gives $\|b_{x}-a_{0}\|\leq\|b_{x}-x\|+\|x-a_{0}\|\to0$. By continuity of $g$ on $A$, both $g(a_{x})$ and $g(b_{x})$ tend to $g(a_{0})$. Since $g(b_{x})\leq\widetilde g(x)\leq g(a_{x})$, the Squeeze Theorem gives $\widetilde g(x)\to g(a_{0})$ along points outside $A$. Along points in $A$, the same limit follows directly from continuity of $g$. Therefore $\widetilde g$ is continuous at $a_{0}$ and is a bounded continuous extension of $g$. $\blacksquare$
+Since $\|b_{x}-a_{0}\|\leq\|b_{x}-x\|+\|x-a_{0}\|$, we also have $b_{x}\to a_{0}$. By continuity of $g$ on $A$, both $g(a_{x})$ and $g(b_{x})$ tend to $g(a_{0})$. The bounds $g(b_{x})\leq\widetilde g(x)\leq g(a_{x})$ and the Squeeze Theorem imply that $\widetilde g(x)\to g(a_{0})$ as $x\to a_{0}$ through $\mathbb{R}^{n}\setminus A$. For $x\in A$, we have $\widetilde g(x)=g(x)$, so continuity of $g$ gives the same limit as $x\to a_{0}$ through $A$. Thus $\widetilde g$ is continuous at $a_{0}$. Since $a_{0}$ was arbitrary, $\widetilde g$ is a bounded continuous extension of $g$ to $\mathbb{R}^{n}$. $\blacksquare$
 
 ### **IV)**
 
 ###### Recall.
-
-- **The space $\ell_{\infty}$.** Its elements are bounded scalar sequences $x=(x_{i})$, with norm $\|x\|_{\infty}=\sup_{i\geq1}|x_{i}|$ and coordinatewise operations. The induced metric is $d(x,y)=\|x-y\|_{\infty}$, and $|x_{i}-y_{i}|\leq d(x,y)$ for every $i$.
-- **Closedness, interior, and nowhere density.** A set in a metric space is closed if and only if it contains the limits in that space of all its convergent sequences. A point $x$ is interior to a set if the open ball $\{y:d(x,y)<r\}$ is contained in the set for some $r>0$. A set is nowhere dense if its closure has empty interior, so for a closed set it suffices to show that its interior is empty.
-- **Cauchy sequences and completeness.** A sequence is Cauchy if, for each $\varepsilon>0$, the distance between any two terms sufficiently far along the sequence is less than $\varepsilon$. A metric space is complete if every Cauchy sequence converges in it. The scalar fields $\mathbb{R}$ and $\mathbb{C}$ are complete under the absolute-value metric.
-- **Scalar modulus.** The modulus satisfies the triangle inequality and is continuous. In particular, if $|u_{j}-v|\leq c$ for all sufficiently large $j$ and $u_{j}\to u$, then $|u-v|\leq c$.
+- **Closedness.** A set in a metric space is closed if and only if it contains the limits in that space of all its convergent sequences.
+- **Nowhere density.** A set is nowhere dense if its closure has empty interior. Since a closed set equals its closure, a closed set with empty interior is nowhere dense.
 - **Baire Category Theorem.** In a complete metric space, a countable union of nowhere dense sets has empty interior.
-
 ###### Proof.
-
-**Closedness of $E_{m}$.** Fix $m\geq1$. Suppose that $x^{(k)}\in E_{m}$ for every $k$ and that $x^{(k)}\to x$ in the supremum norm. For any $i>m$, we have $x^{(k)}_{i}=0$ for all $k$, so
-
+**Closedness of $E_{m}$.** Fix $m\geq1$. Let $(x^{(k)})$ be a sequence in $E_{m}$ converging to $x\in\ell_{\infty}$ in the supremum norm. For each $i>m$, the definition of $E_{m}$ gives $x^{(k)}_{i}=0$ for every $k$. Hence
 $$
 |x_{i}|=|x_{i}-x^{(k)}_{i}|\leq\|x-x^{(k)}\|_{\infty}\longrightarrow0.
 $$
+The left-hand side is independent of $k$, so $x_{i}=0$. Since this holds for every $i>m$, we have $x\in E_{m}$. Thus every sequence in $E_{m}$ that converges in $\ell_{\infty}$ has its limit in $E_{m}$, so $E_{m}$ is closed in $\ell_{\infty}$. $\blacksquare$
 
-Thus $x_{i}=0$ for every $i>m$, which gives $x\in E_{m}$. By the sequential criterion, $E_{m}$ is closed.
+**Empty interior of $E_{m}$.** Let $x\in E_{m}$ and $r>0$. Let $e_{m+1}$ be the sequence with $1$ in coordinate $m+1$ and $0$ elsewhere. Set $y=x+(r/2)e_{m+1}$. The sequence $y$ is bounded because it differs from $x$ in only one coordinate. Since $y-x$ has $r/2$ in that coordinate and $0$ elsewhere,
 
-**Empty interior of $E_{m}$.** Let $x\in E_{m}$ and let $r>0$. Define $e_{m+1}$ to have $1$ in coordinate $m+1$ and $0$ elsewhere, and set $y=x+(r/2)e_{m+1}$. The sequence $y$ is bounded since it differs from the bounded sequence $x$ in only one coordinate. Moreover, $\|y-x\|_{\infty}=r/2<r$, so $y$ lies in the open ball of radius $r$ about $x$. But $x_{m+1}=0$, so $y_{m+1}=r/2\neq0$ and $y\notin E_{m}$. As this works for every $r>0$, $x$ is not interior. Hence $E_{m}$ has empty interior. Since $E_m$ is closed, its closure also has empty interior, so $E_m$ is nowhere dense.
+$$
+\|y-x\|_{\infty}=r/2<r.
+$$
 
-**Completeness of $\ell_{\infty}$.** Let $(z^{(k)})$ be Cauchy in $\ell_{\infty}$. For each $i$, the inequality $|z^{(k)}_{i}-z^{(j)}_{i}|\leq\|z^{(k)}-z^{(j)}\|_{\infty}$ shows that $(z^{(k)}_{i})$ is Cauchy. By completeness of the scalar field, it converges to a scalar $z_{i}$. Put $z=(z_{i})$.
+Thus $y\in B(x,r)$. Since $x_{m+1}=0$, we have $y_{m+1}=r/2\neq0$, so $y\notin E_{m}$. Every open ball centered at a point of $E_{m}$ therefore contains a point outside $E_{m}$. Hence $E_{m}$ has empty interior and, since it is closed, is nowhere dense.
 
-Given $\varepsilon>0$, choose $N$ so that $\|z^{(k)}-z^{(j)}\|_{\infty}<\varepsilon/2$ for all $k,j\geq N$. Fix $k\geq N$ and let $j\to\infty$ in $|z^{(k)}_{i}-z^{(j)}_{i}|<\varepsilon/2$. Continuity of the modulus gives $|z^{(k)}_{i}-z_{i}|\leq\varepsilon/2$ for every $i$, with the same $N$ for all coordinates. Using $k=N$ and the triangle inequality,
+**Completeness of $\ell_{\infty}$.** Let $(z^{(k)})$ be a Cauchy sequence in $\ell_{\infty}$. For each $i\geq1$,
+
+$$
+|z^{(k)}_{i}-z^{(j)}_{i}|\leq\|z^{(k)}-z^{(j)}\|_{\infty}.
+$$
+
+Therefore $(z^{(k)}_{i})_{k\geq1}$ is Cauchy in the scalar field, so it converges to some $z_{i}$ by completeness of that field. Put $z=(z_{i})$. Given $\varepsilon>0$, choose $N$ such that $\|z^{(k)}-z^{(j)}\|_{\infty}<\varepsilon/2$ for all $k,j\geq N$. For every $k\geq N$ and every $i$, letting $j\to\infty$ in the coordinate inequality gives
+
+$$
+|z^{(k)}_{i}-z_{i}|\leq\varepsilon/2.
+$$
+
+In particular, setting $k=N$ and using the triangle inequality gives
 
 $$
 |z_{i}|\leq |z^{(N)}_{i}|+|z^{(N)}_{i}-z_{i}|
 \leq\|z^{(N)}\|_{\infty}+\varepsilon/2.
 $$
 
-The right-hand side is independent of $i$, so $z\in\ell_{\infty}$. Now taking the supremum over $i$ gives $\|z^{(k)}-z\|_{\infty}\leq\varepsilon/2<\varepsilon$ for all $k\geq N$. Therefore $z^{(k)}\to z$ in $\ell_{\infty}$, proving completeness.
+The right-hand side is independent of $i$, so $z\in\ell_{\infty}$. For every $k\geq N$, the same coordinate bound holds for all $i$, and taking the supremum gives $\|z^{(k)}-z\|_{\infty}\leq\varepsilon/2<\varepsilon$. This proves convergence in $\ell_{\infty}$ and hence completeness.
 
-**Apply Baire.** The sets $E_{m}$ are nowhere dense for every $m\geq1$, and $\ell_{\infty}$ is complete. The Baire Category Theorem therefore gives $\operatorname{int}_{\ell_{\infty}}\bigl(\bigcup_{m=1}^{\infty}E_{m}\bigr)=\varnothing$. $\blacksquare$
+**Empty interior of $E$.** Since each $E_{m}$ is nowhere dense, $E=\bigcup_{m=1}^{\infty}E_{m}$ is a countable union of nowhere dense subsets of the complete metric space $\ell_{\infty}$. The Baire Category Theorem therefore gives $\operatorname{int}_{\ell_{\infty}}(E)=\varnothing$. $\blacksquare$
 
 ### **V)**
 
@@ -203,7 +198,7 @@ The right-hand side is independent of $i$, so $z\in\ell_{\infty}$. Now taking th
 
 ###### Proof.
 
-**Well-definedness.** Let $x=(x_{i})\in\ell_{2}$. For $i\geq1$, we have $1/i^{2}\leq1$, so $0\leq |x_{i}|^{2}/i^{2}\leq|x_{i}|^{2}$. By the comparison test,
+**Well-definedness.** Let $x=(x_{i})\in\ell_{2}$. The defining formula gives $(Tx)_{i}=x_{i}/i$ for every $i\geq1$. Since $1/i^{2}\leq1$, we have $0\leq |x_{i}|^{2}/i^{2}\leq|x_{i}|^{2}$. By the comparison test,
 
 $$
 \sum_{i=1}^{\infty}\left|\frac{x_{i}}{i}\right|^{2}
@@ -211,9 +206,9 @@ $$
 \leq\sum_{i=1}^{\infty}|x_{i}|^{2}<\infty.
 $$
 
-Thus $Tx\in\ell_{2}$. Taking square roots of the inequality between the sums gives $\|Tx\|_{2}\leq\|x\|_{2}$ for every $x\in\ell_{2}$.
+Thus $Tx\in\ell_{2}$ for every $x\in\ell_{2}$, so the formula defines a map from $\ell_{2}$ into itself.
 
-**Linearity.** Let $x,y\in\ell_{2}$ and let $\alpha,\beta$ be scalars. For every coordinate $i\geq1$,
+**Linearity.** Let $x,y\in\ell_{2}$ and let $\alpha,\beta$ be scalars. Since the vector operations are coordinatewise, for every $i\geq1$ we have
 
 $$
 [T(\alpha x+\beta y)]_{i}
@@ -221,6 +216,8 @@ $$
 =\alpha(Tx)_{i}+\beta(Ty)_{i}.
 $$
 
-The two sequences agree in every coordinate, so $T(\alpha x+\beta y)=\alpha Tx+\beta Ty$.
+The two sequences agree in every coordinate, so $T(\alpha x+\beta y)=\alpha Tx+\beta Ty$. Thus $T$ is linear.
 
-**Boundedness and exact norm.** The estimate $\|Tx\|_{2}\leq\|x\|_{2}$ proves boundedness with $C=1$. In particular, $\|Tx\|_{2}\leq1$ for every unit vector, so $\|T\|\leq1$. To show equality, take $e_{1}=(1,0,0,\ldots)$. We have $\|e_{1}\|_{2}=1$ and $Te_{1}=e_{1}$ because the first coordinate is divided by $1$ and the remaining coordinates are zero. Hence $\|T\|\geq\|Te_{1}\|_{2}=1$. Combining the two bounds gives $\|T\|=1$. $\blacksquare$
+**Boundedness.** Taking square roots in the series estimate above gives $\|Tx\|_{2}\leq\|x\|_{2}$ for every $x\in\ell_{2}$. Hence $T$ is bounded with $C=1$.
+
+**Operator norm.** For every unit vector $x\in\ell_{2}$, the bound gives $\|Tx\|_{2}\leq1$, so $\|T\|\leq1$. To obtain the reverse inequality, take $e_{1}=(1,0,0,\ldots)$. Since $\|e_{1}\|_{2}=1$ and $Te_{1}=e_{1}$, the definition of the operator norm gives $\|T\|\geq\|Te_{1}\|_{2}=1$. Therefore $\|T\|=1$. $\blacksquare$
