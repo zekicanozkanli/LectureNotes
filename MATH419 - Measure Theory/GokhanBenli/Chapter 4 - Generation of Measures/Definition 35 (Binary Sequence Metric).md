@@ -4,7 +4,7 @@
 > [!rem] This supplementary section is labeled as material for interested readers and not part of the lectures.
 
 ###### Examples.
-> [!eg] Ex. 1: The first-difference distance is a metric on the binary sequence space. (see [Exercise 30 (Metric on Binary Sequences)](../Exercises/Chapter%204%20-%20Generation%20of%20Measures/Exercise%2030%20%28Metric%20on%20Binary%20Sequences%29.md)).
+> [!eg] Ex. 1: The first-difference distance is a metric on the binary sequence space. (see [Exercise Unnumbered (Metric on Binary Sequences)](Exercises/Exercise%20Unnumbered%20%28Metric%20on%20Binary%20Sequences%29.md)).
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 33 (33)).

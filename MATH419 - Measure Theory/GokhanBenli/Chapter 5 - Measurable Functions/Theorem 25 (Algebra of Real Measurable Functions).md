@@ -2,7 +2,7 @@
 > [!thm] [[Theorem 25 (Algebra of Real Measurable Functions)]]: If $f,g:X\to\mathbb R$ are measurable and $c\in\mathbb R$, then $cf$, $f^2$, $f+g$, $fg$, and $|f|$ are measurable.
 
 ###### Examples.
-> [!eg] Ex. 1: {unresolved: the source requests a counterexample but does not supply one.} (see [[Exercise 25 (Measurable Modulus without Measurable Function)]]).
+> [!eg] Ex. 1: {unresolved: the source requests a counterexample but does not supply one.} (see [[Exercise 5.15(3) (Measurable Modulus without Measurable Function)]]).
 
 ###### Proof.
 > [!pf] *Proof.* For scalar multiplication, (Case I ($c=0$)) the function is constant. (Case II ($c>0$)) $(cf)^{-1}((a,\infty))=f^{-1}((a/c,\infty))$. (Case III ($c<0$)) the level set is $f^{-1}((-\infty,a/c))$, measurable by [[Lemma 6 (Equivalent Measurability Tests)]]. For squaring, if $a<0$, the upper level set is $X$; if $a\ge0$, it is $f^{-1}((\sqrt a,\infty))\cup f^{-1}((-\infty,-\sqrt a))$, hence measurable. For sums, the identity

@@ -12,7 +12,7 @@ As in a finite-set example, start with a generating collection and require closu
 > [0,1]=\bigcap_{k=1}^{\infty}\left(-\frac1k,1+\frac1k\right).
 > $$
 
-> [!eg] Ex. 2: The half-open interval $[0,1)=[0,1]\cap(-1,1)$ is a Borel set. (see [[Exercise 6 (Half-Open Borel Interval)]]).
+> [!eg] Ex. 2: The half-open interval $[0,1)=[0,1]\cap(-1,1)$ is a Borel set. (see [[Exercise 3.1.1(4) (Half-Open Borel Interval)]]).
 
 > [!eg] Ex. 3: Every singleton $\{x\}$, where $x\in\mathbb R$, is a Borel set because
 > $$
@@ -35,15 +35,15 @@ As in a finite-set example, start with a generating collection and require closu
 > $$
 > This union is countable because $\mathcal G$ is countable. Hence every open set belongs to $\sigma(\mathcal G)$, giving the reverse inclusion.
 
-> [!eg] Ex. 6: Open balls generate $\mathcal B(\mathbb R^n)$. (see [[Exercise 7 (Open Balls Generate Borel Sets)]]).
+> [!eg] Ex. 6: Open balls generate $\mathcal B(\mathbb R^n)$. (see [[Exercise 3.1.1(5) (Open Balls Generate Borel Sets)]]).
 
-> [!eg] Ex. 7: Closed subsets generate $\mathcal B(\mathbb R^n)$. (see [[Exercise 8 (Closed Sets Generate Borel Sets)]]).
+> [!eg] Ex. 7: Closed subsets generate $\mathcal B(\mathbb R^n)$. (see [[Exercise 3.1.1(6) (Closed Sets Generate Borel Sets)]]).
 
 ###### Dependencies.
 - [[Definition 7 (Sigma-Algebra)]]
 - [[Definition 8 (Generated Sigma-Algebra)]]
-- [[Exercise 3 (Countable Intersections)]]
-- [[Exercise 4 (Intersections of Sigma-Algebras)]]
+- [[Exercise 3.3 (Countable Intersections)]]
+- [[Exercise 3.4 (Intersections of Sigma-Algebras)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 10 (10)).

@@ -15,7 +15,7 @@ The intended requirement is that inverse images of *Borel subsets* of $\mathbb R
 
 > [!eg] Ex. 5: The characteristic function of a measurable set is measurable; see [[Definition 30 (Characteristic Function)]] for the source formula and its flagged endpoint.
 
-> [!eg] Ex. 6: Lebesgue measurability is preserved under almost-everywhere modifications. (see [Exercise 47 (Measurability under Null Modifications)](../Exercises/Chapter%207%20-%20Integrable%20Functions/Exercise%2047%20%28Measurability%20under%20Null%20Modifications%29.md)).
+> [!eg] Ex. 6: Lebesgue measurability is preserved under almost-everywhere modifications. (see [Exercise 7.12(11) (Measurability under Null Modifications)](../Chapter%207%20-%20Integrable%20Functions/Exercises/Exercise%207.12%2811%29%20%28Measurability%20under%20Null%20Modifications%29.md)).
 
 ###### Dependencies.
 - [[Definition 7 (Sigma-Algebra)]]

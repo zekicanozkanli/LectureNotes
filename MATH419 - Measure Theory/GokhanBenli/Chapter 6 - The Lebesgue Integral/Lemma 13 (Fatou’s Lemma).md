@@ -5,7 +5,7 @@
 The increasing-sequence hypothesis is essential for equality in monotone convergence. Fatou’s inequality applies to an arbitrary sequence of nonnegative measurable functions.
 
 ###### Examples.
-> [!eg] Ex. 1: {unresolved: the source requests the spike convergence analysis without supplying its solution.} (see [Exercise 40 (Shrinking Spikes)](../Exercises/Chapter%206%20-%20The%20Lebesgue%20Integral/Exercise%2040%20%28Shrinking%20Spikes%29.md)).
+> [!eg] Ex. 1: {unresolved: the source requests the spike convergence analysis without supplying its solution.} (see [Exercise 6.14(7) (Shrinking Spikes)](Exercises/Exercise%206.14%287%29%20%28Shrinking%20Spikes%29.md)).
 
 > [!eg] Ex. 2. Pointwise Limit of Continuous Functions. Let $X=[0,1]$ with Lebesgue measure $m$, and set $f_n(x)=x^n$ for $n\ge1$. At each $x$, the sequence decreases from $f_1(x)=x$ to $\mathbf{1}_{\{1\}}(x)$. Hence
 >

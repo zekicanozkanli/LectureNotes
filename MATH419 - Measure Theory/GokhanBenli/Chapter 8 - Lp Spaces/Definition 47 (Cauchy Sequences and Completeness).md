@@ -4,7 +4,7 @@
 > [!rem] The norm induces the metric $d(u,v)=N(u-v)$. Complete normed linear spaces are called **Banach spaces**, studied in functional analysis.
 
 ###### Examples.
-> [!eg] Ex. 1: Norm convergence implies the Cauchy property. (see [Exercise 61 (Convergent Sequences Are Cauchy)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2061%20%28Convergent%20Sequences%20Are%20Cauchy%29.md)).
+> [!eg] Ex. 1: Norm convergence implies the Cauchy property. (see [Exercise 8.13(6) (Convergent Sequences Are Cauchy)](Exercises/Exercise%208.13%286%29%20%28Convergent%20Sequences%20Are%20Cauchy%29.md)).
 
 ###### Dependencies.
 - [Definition 44 (Norm and Seminorm)](Definition%2044%20%28Norm%20and%20Seminorm%29.md)

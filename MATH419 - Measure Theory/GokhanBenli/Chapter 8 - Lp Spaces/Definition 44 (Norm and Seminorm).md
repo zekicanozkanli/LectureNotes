@@ -16,9 +16,9 @@
 
 > [!eg] Ex. 5: On continuously differentiable functions on $[a,b]$, $N(f)=\sup_{x\in[a,b]}|f'(x)|$ is a seminorm, and it vanishes exactly for constant functions.
 
-> [!eg] Ex. 6: {unresolved: the exercise gives the inner-product setup but no further question.} (see [Exercise 56 (The Inner-Product Norm)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2056%20%28The%20Inner-Product%20Norm%29.md)).
+> [!eg] Ex. 6: {unresolved: the exercise gives the inner-product setup but no further question.} (see [Exercise 8.13(1) (The Inner-Product Norm)](Exercises/Exercise%208.13%281%29%20%28The%20Inner-Product%20Norm%29.md)).
 
-> [!eg] Ex. 7: A norm induces a metric by $d(u,v)=N(u-v)$. (see [Exercise 60 (Metric Induced by A Norm)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2060%20%28Metric%20Induced%20by%20A%20Norm%29.md)).
+> [!eg] Ex. 7: A norm induces a metric by $d(u,v)=N(u-v)$. (see [Exercise 8.13(5) (Metric Induced by A Norm)](Exercises/Exercise%208.13%285%29%20%28Metric%20Induced%20by%20A%20Norm%29.md)).
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 59 (59)).

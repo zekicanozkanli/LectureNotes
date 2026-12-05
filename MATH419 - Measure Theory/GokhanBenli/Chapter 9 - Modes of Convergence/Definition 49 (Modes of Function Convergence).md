@@ -4,7 +4,7 @@
 > [!rem] Uniform convergence implies pointwise convergence, which implies almost-everywhere convergence. The examples show that the reverse implications fail and that uniform convergence and $L^p$ convergence do not imply one another on arbitrary measure spaces.
 
 ###### Examples.
-> [!eg] Ex. 1: On $\mathbb{R}$ with Lebesgue measure, $f_n=\chi_{(n,n+1)}$ converges pointwise to zero but not uniformly; see [Exercise 37 (Translating Indicator Functions)](../Exercises/Chapter%206%20-%20The%20Lebesgue%20Integral/Exercise%2037%20%28Translating%20Indicator%20Functions%29.md).
+> [!eg] Ex. 1: On $\mathbb{R}$ with Lebesgue measure, $f_n=\chi_{(n,n+1)}$ converges pointwise to zero but not uniformly; see [Exercise 6.14(4) (Translating Indicator Functions)](../Chapter%206%20-%20The%20Lebesgue%20Integral/Exercises/Exercise%206.14%284%29%20%28Translating%20Indicator%20Functions%29.md).
 
 > [!eg] Ex. 2: The functions $g_n=n\chi_{[0,1/n]}$ satisfy $g_n(0)=n$, while $g_n(x)\to0$ for every $x\ne0$. Thus they converge almost everywhere to zero but not pointwise everywhere.
 

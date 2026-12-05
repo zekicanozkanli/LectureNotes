@@ -9,9 +9,9 @@
 The class of Riemann integrable functions lacks desirable closure properties. Henri Lebesgue (1875–1941) devised a theory extending Riemann integration: every Riemann integrable function is Lebesgue integrable with the same integral, and the Lebesgue class is strictly larger. Extending length to more general subsets, together with observations of Jordan and Borel, led to measure theory. The Dirichlet function has Lebesgue integral zero, the value the lecture says one would expect.
 
 ###### Examples.
-> [!eg] Ex. 1: The Dirichlet function $\chi_{\mathbb Q\cap[0,1]}$ is not Riemann integrable, but its Lebesgue integral is $0$. (see [[Exercise 1 (Dirichlet Function)]]).
+> [!eg] Ex. 1: The Dirichlet function $\chi_{\mathbb Q\cap[0,1]}$ is not Riemann integrable, but its Lebesgue integral is $0$. (see [[Exercise Unnumbered (Dirichlet Function)]]).
 
-> [!eg] Ex. 2: The indicators of the first $n$ rational points are Riemann integrable and converge pointwise to the Dirichlet function. (see [[Exercise 2 (Pointwise Limit of Riemann Integrables)]]).
+> [!eg] Ex. 2: The indicators of the first $n$ rational points are Riemann integrable and converge pointwise to the Dirichlet function. (see [[Exercise Unnumbered (Pointwise Limit of Riemann Integrables)]]).
 
 ###### Dependencies.
 - [[Definition 2 (Extended Real Numbers)]]

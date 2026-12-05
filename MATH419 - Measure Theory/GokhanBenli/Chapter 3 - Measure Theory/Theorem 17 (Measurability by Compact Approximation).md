@@ -9,7 +9,7 @@
 - [[Theorem 2 (Heine-Borel)]]
 - [[Lemma 2 (Continuity of Measures)]]
 - [[Lemma 1 (Monotonicity, Difference, and Subadditivity)]]
-- [[Exercise 14 (Compact Sets Have Finite Measure)]]
+- [[Exercise 3.49(2) (Compact Sets Have Finite Measure)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 25 (25), 26 (26)).

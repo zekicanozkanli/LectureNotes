@@ -8,7 +8,7 @@
 > [!rem] The source calls a family satisfying the hypotheses an **elementary family**. For the interval family $\mathcal E_L$, it denotes the corresponding algebra by $\mathcal A_L$; these are finite disjoint unions of the specified left-open intervals. Products of such intervals in $\mathbb R^n$ also satisfy the hypotheses. The footnote notes that right-open intervals can be used instead of left-open intervals.
 
 ###### Examples.
-> [!eg] Ex. 1: Finite unions of members of an elementary family can be written as finite disjoint unions of its members. (see [[Exercise 20 (Disjointifying Finite Elementary Unions)]]).
+> [!eg] Ex. 1: Finite unions of members of an elementary family can be written as finite disjoint unions of its members. (see [[Exercise 4.10(1) (Disjointifying Finite Elementary Unions)]]).
 
 ###### Proof.
 > [!pf] *Proof.* Clearly $\varnothing\in\mathcal A$. Let $A=\bigsqcup_{i=1}^nE_i$ with $E_i\in\mathcal E$, and write $E_i^c=\bigsqcup_{j=1}^{m_i}B_j^i$, where the $B_j^i\in\mathcal E$ are disjoint. Add empty sets to make every $m_i=m$. The source then prints 

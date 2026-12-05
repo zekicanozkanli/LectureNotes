@@ -5,7 +5,7 @@
 > [!pf] *Proof.* The equivalence follows from the finite-absolute-integral criterion. Since $|f|=f^++f^-$, $|\int f\,d\mu|=|\int f^+\,d\mu-\int f^-\,d\mu|\le\int f^+\,d\mu+\int f^-\,d\mu=\int|f|\,d\mu$.$\blacksquare$
 
 ###### Dependencies.
-- [Exercise 43 (The Absolute-Integral Criterion)](../Exercises/Chapter%207%20-%20Integrable%20Functions/Exercise%2043%20%28The%20Absolute-Integral%20Criterion%29.md)
+- [Exercise 7.12(1) (The Absolute-Integral Criterion)](Exercises/Exercise%207.12%281%29%20%28The%20Absolute-Integral%20Criterion%29.md)
 - [Definition 43 (Integrable Function)](Definition%2043%20%28Integrable%20Function%29.md)
 - [Corollary T27.01 (Linearity and Nonnegative Series)](../Chapter%206%20-%20The%20Lebesgue%20Integral/Corollary%20T27.01%20%28Linearity%20and%20Nonnegative%20Series%29.md)
 

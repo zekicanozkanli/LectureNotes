@@ -12,13 +12,13 @@ The impossibility of assigning the desired measure to every subset leads to choo
 
 > [!eg] Ex. 2: On $X=\mathbb N$, the family $\{\varnothing,\{0,2,4,\ldots\},\{1,3,5,\ldots\},\mathbb N\}$ is a $\sigma$-algebra.
 
-> [!eg] Ex. 3: If $X$ is uncountable, the family of countable subsets and subsets with countable complements is a $\sigma$-algebra. The lecture recalls that a countable union of countable sets is countable. (see [[MATH419 - Measure Theory/GokhanBenli/Exercises/Chapter 3 - Measure Theory/Exercise 5 (Countable-Cocountable Sigma-Algebra).md|Exercise 5 (Countable-Cocountable Sigma-Algebra)]]).
+> [!eg] Ex. 3: If $X$ is uncountable, the family of countable subsets and subsets with countable complements is a $\sigma$-algebra. The lecture recalls that a countable union of countable sets is countable. (see [[MATH419 - Measure Theory/GokhanBenli/Chapter 3 - Measure Theory/Exercises/Exercise 3.1.1(3) (Countable-Cocountable Sigma-Algebra).md|Exercise 3.1.1(3) (Countable-Cocountable Sigma-Algebra)]]).
 
-> [!eg] Ex. 4: A $\sigma$-algebra is closed under countable intersections. (see [[Exercise 3 (Countable Intersections)]]).
+> [!eg] Ex. 4: A $\sigma$-algebra is closed under countable intersections. (see [[Exercise 3.3 (Countable Intersections)]]).
 
-> [!eg] Ex. 5: An intersection of $\sigma$-algebras on the same set is a $\sigma$-algebra. (see [[Exercise 4 (Intersections of Sigma-Algebras)]]).
+> [!eg] Ex. 5: An intersection of $\sigma$-algebras on the same set is a $\sigma$-algebra. (see [[Exercise 3.4 (Intersections of Sigma-Algebras)]]).
 
-> [!eg] Ex. 6: Disjointification produces pairwise disjoint sets with the same union. (see [[MATH419 - Measure Theory/GokhanBenli/Exercises/Chapter 3 - Measure Theory/Exercise 9 (Disjointification Trick).md|Exercise 9 (Disjointification Trick)]]).
+> [!eg] Ex. 6: Disjointification produces pairwise disjoint sets with the same union. (see [[MATH419 - Measure Theory/GokhanBenli/Chapter 3 - Measure Theory/Exercises/Exercise 3.1.1(7) (Disjointification Trick).md|Exercise 3.1.1(7) (Disjointification Trick)]]).
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 10 (10)).

@@ -4,7 +4,7 @@
 > [!rem] They satisfy $f=f^+-f^-$, $|f|=f^++f^-$, $f^+=(|f|+f)/2$, and $f^-=(|f|-f)/2$. Consequently $f$ is measurable if and only if both $f^+$ and $f^-$ are measurable.
 
 ###### Examples.
-> [!eg] Ex. 1: Negative scalar multiplication exchanges the positive and negative parts, with scale factor $-c$. (see [Exercise 48 (Parts under Negative Scaling)](../Exercises/Chapter%207%20-%20Integrable%20Functions/Exercise%2048%20%28Parts%20under%20Negative%20Scaling%29.md)).
+> [!eg] Ex. 1: Negative scalar multiplication exchanges the positive and negative parts, with scale factor $-c$. (see [Exercise 7.12(2) (Parts under Negative Scaling)](../Chapter%207%20-%20Integrable%20Functions/Exercises/Exercise%207.12%282%29%20%28Parts%20under%20Negative%20Scaling%29.md)).
 
 ###### Dependencies.
 - [[Theorem 25 (Algebra of Real Measurable Functions)]]

@@ -8,7 +8,7 @@
 The systematic construction extends measures from *simple sets* on an algebra to measures on a $\sigma$-algebra. It provides an alternative, equivalent construction of Lebesgue measure and will be used for product measures. The lecture omits some proofs because they parallel the Euclidean arguments.
 
 ###### Examples.
-> [!eg] Ex. 1: The left-open interval family has the elementary-family properties; its finite-union algebra is not a $\sigma$-algebra. (see [[Exercise 18 (The Left-Open Interval Algebra)]]).
+> [!eg] Ex. 1: The left-open interval family has the elementary-family properties; its finite-union algebra is not a $\sigma$-algebra. (see [[Exercise 4.10(2) (The Left-Open Interval Algebra)]]).
 
 ###### Dependencies.
 - [[Definition 7 (Sigma-Algebra)]]

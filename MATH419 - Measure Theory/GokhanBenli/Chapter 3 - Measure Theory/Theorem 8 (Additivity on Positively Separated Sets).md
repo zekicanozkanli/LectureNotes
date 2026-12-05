@@ -9,7 +9,7 @@
 - [[Definition 17 (Diameter)]]
 - [[Definition 16 (Lebesgue Outer Measure)]]
 - [[Theorem 7 (Outer Measure Monotonicity and Subadditivity)]]
-- [[Exercise 13 (Outer Measure Using Small Cells)]]
+- [[Exercise 3.24(1) (Outer Measure Using Small Cells)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 16 (16)).

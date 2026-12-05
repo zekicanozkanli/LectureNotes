@@ -11,7 +11,7 @@
 - [Lemma 13 (Fatou’s Lemma)](../Chapter%206%20-%20The%20Lebesgue%20Integral/Lemma%2013%20%28Fatou%E2%80%99s%20Lemma%29.md)
 - [Theorem 34 (Minkowski’s Inequality)](Theorem%2034%20%28Minkowski%E2%80%99s%20Inequality%29.md)
 - [Theorem 29 (Lebesgue Dominated Convergence Theorem)](../Chapter%207%20-%20Integrable%20Functions/Theorem%2029%20%28Lebesgue%20Dominated%20Convergence%20Theorem%29.md)
-- [Exercise 41 (Finite Integral Implies Finiteness)](../Exercises/Chapter%206%20-%20The%20Lebesgue%20Integral/Exercise%2041%20%28Finite%20Integral%20Implies%20Finiteness%29.md)
+- [Exercise 6.14(8) (Finite Integral Implies Finiteness)](../Chapter%206%20-%20The%20Lebesgue%20Integral/Exercises/Exercise%206.14%288%29%20%28Finite%20Integral%20Implies%20Finiteness%29.md)
 - [Corollary L9.1 (Measurability of Pointwise Limits)](../Chapter%205%20-%20Measurable%20Functions/Corollary%20L9.1%20%28Measurability%20of%20Pointwise%20Limits%29.md)
 
 ###### References.

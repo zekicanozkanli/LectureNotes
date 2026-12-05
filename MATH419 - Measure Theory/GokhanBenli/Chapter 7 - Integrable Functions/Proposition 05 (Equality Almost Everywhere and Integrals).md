@@ -25,7 +25,7 @@
 > so $f=g$ $\delta_0$-almost everywhere.
 
 ###### Examples.
-> [!eg] Ex. 1: Equality almost everywhere is an equivalence relation. (see [Exercise 57 (Equality Almost Everywhere Is Equivalence)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2057%20%28Equality%20Almost%20Everywhere%20Is%20Equivalence%29.md)).
+> [!eg] Ex. 1: Equality almost everywhere is an equivalence relation. (see [Exercise 8.13(2) (Equality Almost Everywhere Is Equivalence)](../Chapter%208%20-%20Lp%20Spaces/Exercises/Exercise%208.13%282%29%20%28Equality%20Almost%20Everywhere%20Is%20Equivalence%29.md)).
 
 ###### Proof.
 > [!pf] *Proof.* By [Corollary L13.01 (Zero Integral Criterion)](../Chapter%206%20-%20The%20Lebesgue%20Integral/Corollary%20L13.01%20%28Zero%20Integral%20Criterion%29.md), $\int|f-g|=0$ is equivalent to $|f-g|=0$ almost everywhere, which is equivalent to $f=g$ almost everywhere. If the absolute difference has integral zero, [Theorem 28 (Absolute Integrability)](Theorem%2028%20%28Absolute%20Integrability%29.md) gives $|\int_Ef-\int_Eg|=|\int\chi_E(f-g)|\le\int\chi_E|f-g|=0$. Finally suppose equality almost everywhere fails. At least one of $(f-g)^+$ and $(f-g)^-$ is not zero almost everywhere. In the first case let $E=\{(f-g)^+>0\}$, which has positive measure. By [Corollary L13.01 (Zero Integral Criterion)](../Chapter%206%20-%20The%20Lebesgue%20Integral/Corollary%20L13.01%20%28Zero%20Integral%20Criterion%29.md), $\int_E(f-g)^+>0$, while $(f-g)^-=0$ on $E$. Therefore $\int_Ef-\int_Eg=\int_E(f-g)>0$, contradicting condition iii. The other case is similar.$\blacksquare$

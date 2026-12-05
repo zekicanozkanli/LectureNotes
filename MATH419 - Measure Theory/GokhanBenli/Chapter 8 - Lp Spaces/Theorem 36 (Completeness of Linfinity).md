@@ -9,7 +9,7 @@
 ###### Dependencies.
 - [Definition 48 (Essentially Bounded Functions)](Definition%2048%20%28Essentially%20Bounded%20Functions%29.md)
 - [Definition 47 (Cauchy Sequences and Completeness)](Definition%2047%20%28Cauchy%20Sequences%20and%20Completeness%29.md)
-- [Exercise 64 (Properties of Essential Bounds)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2064%20%28Properties%20of%20Essential%20Bounds%29.md)
+- [Exercise 8.13(9) (Properties of Essential Bounds)](Exercises/Exercise%208.13%289%29%20%28Properties%20of%20Essential%20Bounds%29.md)
 - [Corollary L9.1 (Measurability of Pointwise Limits)](../Chapter%205%20-%20Measurable%20Functions/Corollary%20L9.1%20%28Measurability%20of%20Pointwise%20Limits%29.md)
 
 ###### References.

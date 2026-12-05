@@ -114,15 +114,15 @@ We will start by honoring Riemann integral. Begin by partitioning a bounded clos
 
 > [!eg] Ex. 19: An intersection of $\sigma$-algebras on the same set is a $\sigma$-algebra. (see [[Exercise 4 (Intersection Of Sigma-Algebras)]]).
 
-> [!eg] Ex. 20: The countable-cocountable family on an uncountable set is a $\sigma$-algebra. (see [[Exercise 5 (Countable-Cocountable Sigma-Algebra)]]).
+> [!eg] Ex. 20: The countable-cocountable family on an uncountable set is a $\sigma$-algebra. (see [[Exercise 3.1.1(3) (Countable-Cocountable Sigma-Algebra)]]).
 
-> [!eg] Ex. 21: The disjointified sequence has the same union as the original sequence. (see [[Exercise 9 (Disjointification Trick)]]).
+> [!eg] Ex. 21: The disjointified sequence has the same union as the original sequence. (see [[Exercise 3.1.1(7) (Disjointification Trick)]]).
 
 ###### Dependencies.
 - [[Exercise 3 (Countable Intersections In A Sigma-Algebra)]]
 - [[Exercise 4 (Intersection Of Sigma-Algebras)]]
-- [[Exercise 5 (Countable-Cocountable Sigma-Algebra)]]
-- [[Exercise 9 (Disjointification Trick)]]
+- [[Exercise 3.1.1(3) (Countable-Cocountable Sigma-Algebra)]]
+- [[Exercise 3.1.1(7) (Disjointification Trick)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 10 (10)).

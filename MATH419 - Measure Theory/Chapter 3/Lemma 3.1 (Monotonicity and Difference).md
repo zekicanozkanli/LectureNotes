@@ -11,7 +11,7 @@
 ###### Dependencies.
 - [[Definition 3.1 (Measure)]]
 - [[Definition 2.1 (Sigma-Algebra)]]
-- [[Exercise 9 (Disjointification Trick)]]
+- [[Exercise 3.1.1(7) (Disjointification Trick)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 11 (11), 12 (12)).

@@ -4,9 +4,9 @@
 > [!rem] The source introduces the product $f\chi_E$ for $f\in M(X,\mathcal{A})$ using [Lemma 10 (Products of Extended Measurable Functions)](../Chapter%205%20-%20Measurable%20Functions/Lemma%2010%20%28Products%20of%20Extended%20Measurable%20Functions%29.md). This stage defines its integral for nonnegative $f$; signed integration is introduced in the next section.
 
 ###### Examples.
-> [!eg] Ex. 1: {unresolved: the requested explicit formula and interpretations are not supplied in this exercise.} (see [Exercise 36 (Integration with Counting Measure)](../Exercises/Chapter%206%20-%20The%20Lebesgue%20Integral/Exercise%2036%20%28Integration%20with%20Counting%20Measure%29.md)).
+> [!eg] Ex. 1: {unresolved: the requested explicit formula and interpretations are not supplied in this exercise.} (see [Exercise 6.14(3) (Integration with Counting Measure)](Exercises/Exercise%206.14%283%29%20%28Integration%20with%20Counting%20Measure%29.md)).
 
-> [!eg] Ex. 2: A nonnegative measurable function with finite integral is finite almost everywhere. (see [Exercise 41 (Finite Integral Implies Finiteness)](../Exercises/Chapter%206%20-%20The%20Lebesgue%20Integral/Exercise%2041%20%28Finite%20Integral%20Implies%20Finiteness%29.md)).
+> [!eg] Ex. 2: A nonnegative measurable function with finite integral is finite almost everywhere. (see [Exercise 6.14(8) (Finite Integral Implies Finiteness)](Exercises/Exercise%206.14%288%29%20%28Finite%20Integral%20Implies%20Finiteness%29.md)).
 
 ###### Dependencies.
 - [Definition 40 (Integral of A Simple Function)](Definition%2040%20%28Integral%20of%20A%20Simple%20Function%29.md)

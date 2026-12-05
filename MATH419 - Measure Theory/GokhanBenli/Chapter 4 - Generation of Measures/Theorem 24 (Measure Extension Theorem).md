@@ -7,7 +7,7 @@
 > [!rem] The lecturer mentions Hahn, Carathéodory, Fréchet, and Kolmogorov among names attached to the extension theorem and does not select one attribution.
 
 ###### Examples.
-> [!eg] Ex. 1: {unresolved: the requested family includes $k=0$, for which the displayed measure claim is inconsistent.} (see [[Exercise 22 (Nonunique Extensions)]]).
+> [!eg] Ex. 1: {unresolved: the requested family includes $k=0$, for which the displayed measure claim is inconsistent.} (see [[Exercise 4.10(4) (Nonunique Extensions)]]).
 
 ###### Proof.
 > [!pf] *Proof.* Existence follows from [[Theorem 23 (Carathéodory Extension Construction)]]. Let $\nu$ be a measure on $\mathcal B$ extending $\mu$. (Case I ($\mu(X)<\infty$)) For $E\in\mathcal B$ covered by $(E_n)$ in $\mathcal A$, $\nu(E)\le\nu(\bigcup_nE_n)\le\sum_n\nu(E_n)=\sum_n\mu(E_n)$; taking the infimum gives $\nu(E)\le\mu^*(E)$. Now $\nu(X)=\nu(E)+\nu(X\setminus E)\le\mu^*(E)+\mu^*(X\setminus E)=\mu^*(X)=\nu(X)<\infty$. Equality of these finite totals forces $\nu(E)=\mu^*(E)$. (Case II ($\mu$ is $\sigma$-finite)) Choose increasing $F_n\in\mathcal A$ with $\mu(F_n)<\infty$ and $X=\bigcup_nF_n$. The finite case gives $\mu^*(E\cap F_n)=\nu(E\cap F_n)$ for $E\in\mathcal B$. {The source writes an undefined $\mathcal A_1$ at the corresponding position before applying the identity to $E\in\mathcal B$.} Continuity from below yields $\mu^*(E)=\lim_n\mu^*(E\cap F_n)=\lim_n\nu(E\cap F_n)=\nu(E)$, establishing uniqueness.$\blacksquare$

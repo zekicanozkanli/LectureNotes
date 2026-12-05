@@ -7,17 +7,17 @@
 
 we can use different forms in different cases.
 ###### Examples.
-> [!eg] Ex. 1: The four strict and weak upper and lower level-set conditions are equivalent. (see [[Exercise 23 (Complete The Measurability Equivalences)]]).
+> [!eg] Ex. 1: The four strict and weak upper and lower level-set conditions are equivalent. (see [[Exercise 5.15(1) (Complete The Measurability Equivalences)]]).
 
 ###### Proof.
-> [!pf] *Proof.* The source proves only that condition i implies condition iii. Since $[a,\infty)=\bigcap_{n=1}^{\infty}(a-1/n,\infty)$, inverse images preserve this intersection: $f^{-1}([a,\infty))=\bigcap_{n=1}^{\infty}f^{-1}((a-1/n,\infty))$. Thus closure under countable intersections gives condition iii. The other implications are assigned as [[Exercise 23 (Complete The Measurability Equivalences)]].$\blacksquare$
+> [!pf] *Proof.* The source proves only that condition i implies condition iii. Since $[a,\infty)=\bigcap_{n=1}^{\infty}(a-1/n,\infty)$, inverse images preserve this intersection: $f^{-1}([a,\infty))=\bigcap_{n=1}^{\infty}f^{-1}((a-1/n,\infty))$. Thus closure under countable intersections gives condition iii. The other implications are assigned as [[Exercise 5.15(1) (Complete The Measurability Equivalences)]].$\blacksquare$
 
 ###### Dependencies.
 - [[Definition 29 (Measurable Real-Valued Function)]]
 - [[Definition 7 (Sigma-Algebra)]]
 - [[Theorem 3 (Inverse Images of Set Operations)]]
-- [[Exercise 3 (Countable Intersections)]]
-- [[Exercise 23 (Complete The Measurability Equivalences)]]
+- [[Exercise 3.3 (Countable Intersections)]]
+- [[Exercise 5.15(1) (Complete The Measurability Equivalences)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 36 (36)).

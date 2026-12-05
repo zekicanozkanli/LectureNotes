@@ -14,7 +14,7 @@
 - [[Definition 21 (Carathéodory Measurability)]]
 - [[Lemma 4 (Finite Outer Measure Test)]]
 - [[Theorem 7 (Outer Measure Monotonicity and Subadditivity)]]
-- [[MATH419 - Measure Theory/GokhanBenli/Exercises/Chapter 3 - Measure Theory/Exercise 9 (Disjointification Trick).md|Exercise 9 (Disjointification Trick)]]
+- [[MATH419 - Measure Theory/GokhanBenli/Chapter 3 - Measure Theory/Exercises/Exercise 3.1.1(7) (Disjointification Trick).md|Exercise 3.1.1(7) (Disjointification Trick)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 20 (20), 21 (21)).

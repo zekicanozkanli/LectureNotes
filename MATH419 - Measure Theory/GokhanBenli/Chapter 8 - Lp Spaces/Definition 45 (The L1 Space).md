@@ -4,9 +4,9 @@
 > [!rem] The lecture customarily writes an element as a function $f$, with the understanding that it represents an almost-everywhere equivalence class. Identification removes the zero-distance ambiguity described in [Proposition 05 (Equality Almost Everywhere and Integrals)](../Chapter%207%20-%20Integrable%20Functions/Proposition%2005%20%28Equality%20Almost%20Everywhere%20and%20Integrals%29.md).
 
 ###### Examples.
-> [!eg] Ex. 1: The quotient operations and absolute-integral norm make $L^1$ a normed space. (see [Exercise 58 (The Normed Quotient L1)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2058%20%28The%20Normed%20Quotient%20L1%29.md)).
+> [!eg] Ex. 1: The quotient operations and absolute-integral norm make $L^1$ a normed space. (see [Exercise 8.13(3) (The Normed Quotient L1)](Exercises/Exercise%208.13%283%29%20%28The%20Normed%20Quotient%20L1%29.md)).
 
-> [!eg] Ex. 2: On a finite measure space, integrability is equivalent to the stated summability of level-layer measures. (see [Exercise 65 (Integrability by Level Layers)](../Exercises/Chapter%208%20-%20Lp%20Spaces/Exercise%2065%20%28Integrability%20by%20Level%20Layers%29.md)).
+> [!eg] Ex. 2: On a finite measure space, integrability is equivalent to the stated summability of level-layer measures. (see [Exercise 8.13(10) (Integrability by Level Layers)](Exercises/Exercise%208.13%2810%29%20%28Integrability%20by%20Level%20Layers%29.md)).
 
 ###### Dependencies.
 - [Definition 43 (Integrable Function)](../Chapter%207%20-%20Integrable%20Functions/Definition%2043%20%28Integrable%20Function%29.md)

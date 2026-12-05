@@ -19,9 +19,9 @@
 > $$
 
 ###### Examples.
-> [!eg] Ex. 1: The constructed approximants are nonnegative, increase pointwise to $f$, lie below $f$, and have finite range. (see [[Exercise 26 (Properties of The Simple Approximants)]]).
+> [!eg] Ex. 1: The constructed approximants are nonnegative, increase pointwise to $f$, lie below $f$, and have finite range. (see [[Exercise 5.15(4) (Properties of The Simple Approximants)]]).
 
-> [!eg] Ex. 2: The constructed simple approximants converge uniformly when $f$ is bounded. (see [[MATH419 - Measure Theory/GokhanBenli/Exercises/Chapter 5 - Measurable Functions/Exercise 27 (Uniform Approximation of Bounded Functions).md|Exercise 27 (Uniform Approximation of Bounded Functions)]]).
+> [!eg] Ex. 2: The constructed simple approximants converge uniformly when $f$ is bounded. (see [[MATH419 - Measure Theory/GokhanBenli/Chapter 5 - Measurable Functions/Exercises/Exercise 5.15(5) (Uniform Approximation of Bounded Functions).md|Exercise 5.15(5) (Uniform Approximation of Bounded Functions)]]).
 
 > [!eg] Ex. 3. Approximating an Extended Real-Valued Function
 >

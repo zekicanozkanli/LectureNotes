@@ -6,7 +6,7 @@
 >  Its values lie in $[0,\infty]$.
 
 ###### Examples.
-> [!eg] Ex. 1: The length pre-measure generates $m^*$ and provides another construction of Lebesgue measure. (see [[Exercise 19 (Length Generates Lebesgue Outer Measure)]]).
+> [!eg] Ex. 1: The length pre-measure generates $m^*$ and provides another construction of Lebesgue measure. (see [[Exercise 4.10(5) (Length Generates Lebesgue Outer Measure)]]).
 
 ###### Dependencies.
 - [[Definition 26 (Pre-Measure)]]

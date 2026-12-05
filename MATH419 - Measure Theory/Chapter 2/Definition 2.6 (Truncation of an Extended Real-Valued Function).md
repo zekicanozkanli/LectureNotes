@@ -15,11 +15,11 @@
 > The lecture uses integer truncations $f_n(x)=\max\{-n,\min\{f(x),n\}\}$, which converge pointwise to $f$, in the product proof. Measurability of a truncation at an arbitrary real height $r>0$ is assigned as an exercise.
 
 ###### Examples.
-> [!eg] Ex. 1: Each truncation $f^r$ is measurable. (see [[Exercise 24 (Measurability of Truncations)]]).
+> [!eg] Ex. 1: Each truncation $f^r$ is measurable. (see [[Exercise 5.15(2) (Measurability of Truncations)]]).
 
 ###### Dependencies.
 - [[Definition 2.5 (Extended Real-Valued Measurable Function)]]
-- [[Exercise 24 (Measurability of Truncations)]]
+- [[Exercise 5.15(2) (Measurability of Truncations)]]
 
 ###### References.
 [1] Benli (2026 Fall) *Lecture* (pp. 38 (38), 40 (40)).
