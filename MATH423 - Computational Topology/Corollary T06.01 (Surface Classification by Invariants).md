@@ -12,6 +12,6 @@
 
 [2] Pamuk, M. (2026). *[Triangulations, Classification of Surfaces and Abstract Simplicial Complexes](_materials/Pamuk-2.pdf)* (pp. 5 (5)).
 
-[3] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 1 (1), 7 (7)).
+[3] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 1 (1), 7 (7)).
 
 #mathematics #computational-topology #corollary

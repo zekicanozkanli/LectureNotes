@@ -48,9 +48,9 @@
 
 [2] Pamuk, M. (2026). *[MATH423: Introduction to Computational Topology: Lecture Notes](_materials/Pamuk-3.pdf)* (pp. 6 (6), 7 (7), 8 (8)).
 
-[3] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](_materials/Pamuk-Applications-3.pdf)* (pp. 6 (6)).
+[3] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](Pamuk-Examples-1.pdf)* (pp. 6 (6)).
 
-[4] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 3 (3), 5 (5), 6 (6), 9 (9), 11 (11), 12 (12), 13 (13)).
+[4] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 3 (3), 5 (5), 6 (6), 9 (9), 11 (11), 12 (12), 13 (13)).
 
 [5] Pamuk, M. (2026). *[Lecture notes on simplicial homology](_materials/Pamuk-4.pdf)* (pp. 3 (3), 11 (11), 12 (12), 16 (16), 18 (18), 19 (19), 20 (20)).
 

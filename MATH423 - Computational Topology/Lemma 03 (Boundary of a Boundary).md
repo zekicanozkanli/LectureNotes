@@ -24,9 +24,9 @@
 ###### References.
 [1] Pamuk (2026 Fall) *Lecture*.
 
-[2] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](_materials/Pamuk-Applications-3.pdf)* (pp. 2 (2)).
+[2] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](Pamuk-Examples-1.pdf)* (pp. 2 (2)).
 
-[3] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 2 (2), 4 (4), 5 (5), 7 (7), 10 (10), 11 (11)).
+[3] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 2 (2), 4 (4), 5 (5), 7 (7), 10 (10), 11 (11)).
 
 [4] Pamuk (2026 Fall) *Lecture*. [Cycles, boundaries, and homology](_attachments/handwritten-homology/cycles-and-homology.png) (handwritten source).
 

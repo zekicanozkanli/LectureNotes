@@ -10,6 +10,6 @@
 ###### References.
 [1] Pamuk (2026 Fall) *Lecture*.
 
-[2] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](../_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 1 (1), 7 (7)).
+[2] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 1 (1), 7 (7)).
 
 #mathematics #computational-topology #exercise

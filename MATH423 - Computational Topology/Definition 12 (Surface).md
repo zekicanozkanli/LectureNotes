@@ -20,6 +20,6 @@
 
 [3] Pamuk (2026 Fall) *Lecture*. [Previously supplied handwritten source](_attachments/23eac36d-M11-9fc3243c93cf.png).
 
-[4] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 3 (3), 9 (9)).
+[4] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 3 (3), 9 (9)).
 
 #mathematics #computational-topology #definition

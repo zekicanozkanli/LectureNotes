@@ -39,6 +39,6 @@ Polygonal presentations encode gluing globally, whereas scanned surfaces, comput
 
 [3] Pamuk, M. (2026). *[Triangulations, Classification of Surfaces and Abstract Simplicial Complexes](_materials/Pamuk-2.pdf)* (pp. 1 (1), 2 (2), 4 (4), 5 (5)).
 
-[4] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 3 (3), 5 (5), 8 (8), 11 (11), 12 (12)).
+[4] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 3 (3), 5 (5), 8 (8), 11 (11), 12 (12)).
 
 #mathematics #computational-topology #definition

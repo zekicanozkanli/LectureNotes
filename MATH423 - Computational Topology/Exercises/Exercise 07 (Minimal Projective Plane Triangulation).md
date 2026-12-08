@@ -59,7 +59,7 @@
 
 [2] Pamuk, M. (2026). *[MATH423: Introduction to Computational Topology: Lecture Notes](../_materials/Pamuk-3.pdf)* (pp. 10 (10)).
 
-[3] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](../_materials/Pamuk-Applications-3.pdf)* (pp. 8 (8)).
+[3] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](Pamuk-Examples-1.pdf)* (pp. 8 (8)).
 
 [4] Pamuk, M. (2026). *[Triangulations, Classification of Surfaces and Abstract Simplicial Complexes](../_materials/Pamuk-2.pdf)* (pp. 5 (5), 7 (7)).
 

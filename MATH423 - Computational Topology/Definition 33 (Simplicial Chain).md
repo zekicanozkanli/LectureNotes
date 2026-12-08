@@ -14,7 +14,7 @@
 ###### References.
 [1] Pamuk (2026 Fall) *Lecture*.
 
-[2] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](_materials/Pamuk-Applications-3.pdf)* (pp. 1 (1)).
+[2] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](Pamuk-Examples-1.pdf)* (pp. 1 (1)).
 
 [3] Pamuk (2026 Fall) *Lecture*. [Chains and the boundary operator](_attachments/handwritten-homology/chains-and-boundaries.png) (handwritten source).
 

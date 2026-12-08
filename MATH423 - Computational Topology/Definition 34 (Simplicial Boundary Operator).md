@@ -79,9 +79,9 @@
 ###### References.
 [1] Pamuk (2026 Fall) *Lecture*.
 
-[2] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](_materials/Pamuk-Applications-3.pdf)* (pp. 1 (1), 2 (2), 3 (3), 4 (4), 6 (6)).
+[2] Pamuk, M. (2026). *[Worked Calculations for Sections 6.1–6.4](Pamuk-Examples-1.pdf)* (pp. 1 (1), 2 (2), 3 (3), 4 (4), 6 (6)).
 
-[3] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](_materials/Pamuk%20-%20Midterm%201%20Preparation%20Worksheet.pdf)* (pp. 4 (4), 10 (10), 11 (11)).
+[3] Pamuk, M. (2026). *[Midterm 1 Preparation Worksheet](Pamuk-Examples-2.pdf)* (pp. 4 (4), 10 (10), 11 (11)).
 
 [4] Pamuk (2026 Fall) *Lecture*. [Chains and the boundary operator](_attachments/handwritten-homology/chains-and-boundaries.png) (handwritten source).
 
