@@ -27,9 +27,18 @@ Ex. 0: Örneğin \(\mathbb R\)’de \(|t|\le 1\) koşulunu sağlayan noktalar \(
 
 > [!eg] Ex. 7: For $x\in Y\subseteq X$ with the subspace topology, $\eta_Y(x)=\{N\cap Y\mid N\in\eta_X(x)\}$ (see [Exercise 105 (Subspace Exterior Boundary and Neighbourhoods)](Exercises/Exercise%20105%20%28Subspace%20Exterior%20Boundary%20and%20Neighbourhoods%29.md)).
 
+> [!eg] Ex. 8: For every $x$, the open members of $\eta(x)$ form a neighbourhood base at $x$ (see [Exercise 112 (Open Neighbourhoods Form Local Bases)](Exercises/Exercise%20112%20%28Open%20Neighbourhoods%20Form%20Local%20Bases%29.md)).
+
+> [!eg] Ex. 9: In a discrete space, $\{\{x\}\}$ is a neighbourhood base at each $x$ (see [Exercise 113 (Singleton Bases in Discrete Spaces)](Exercises/Exercise%20113%20%28Singleton%20Bases%20in%20Discrete%20Spaces%29.md)).
+
+> [!eg] Ex. 10: In the usual real line, $\{(x-\varepsilon,x+\varepsilon)\mid\varepsilon>0\}$ is a neighbourhood base at $x$ (see [Exercise 114 (Interval Local Bases on Reals)](Exercises/Exercise%20114%20%28Interval%20Local%20Bases%20on%20Reals%29.md)).
+
+> [!eg] Ex. 11: For $\mathcal{B}\subseteq\mathcal{T}$, the families $\{M\in\mathcal{B}\mid x\in M\}$ are neighbourhood bases at every point if and only if $\mathcal{B}$ is a basis (see [Exercise 115 (Bases from Local Bases)](Exercises/Exercise%20115%20%28Bases%20from%20Local%20Bases%29.md)).
+
 ###### Dependencies.
 - [Definition 01 (Topological Space)](Definition%2001%20(Topological%20Space).md)
 - [Definition 16 (Interior)](Definition%2016%20%28Interior%29.md)
+- Neighbourhood Bases {unresolved}
 
 ###### References.
 [1] Talu (2026 Fall) *Lecture*.
@@ -38,5 +47,7 @@ Ex. 0: Örneğin \(\mathbb R\)’de \(|t|\le 1\) koşulunu sağlayan noktalar \(
 [4] [420-Week 6-Lecture 2.pdf](_attachments/420-Week%206-Lecture%202.pdf) (pp. 131 (1), 132 (2), 133 (3), 136 (6)).
 
 [5] [420-Exercise Set 4.pdf](_attachments/420-Exercise%20Set%204.pdf) (pp. unnumbered (1)).
+
+[6] [420-Week 11-Lecture 2.pdf](_attachments/420-Week%2011-Lecture%202.pdf) (pp. 276 (1), 277 (2)).
 
 #mathematics #point-set-topology #definition

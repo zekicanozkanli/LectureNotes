@@ -9,7 +9,7 @@
     "ctime": 1796721045887,
     "mtime": 1796721045890
   },
-  "updatedAt": "2026-12-09T17:26:40.227Z",
+  "updatedAt": "2026-12-10T13:01:59.693Z",
   "strokes": [
     {
       "inkSettings": {
@@ -1968,7 +1968,7 @@
       "manualBoxSize": true,
       "boxWidthScale": 0.04267701260911736,
       "boxHeightScale": 0.06653744002741604,
-      "zIndex": 37,
+      "zIndex": 2,
       "createdAt": "2026-12-09T17:20:12.325Z"
     },
     {
@@ -1991,7 +1991,7 @@
       "manualBoxSize": true,
       "boxWidthScale": 0.2133850630455868,
       "boxHeightScale": 0.04386566141192598,
-      "zIndex": 51,
+      "zIndex": 3,
       "createdAt": "2026-12-09T17:20:23.177Z"
     },
     {
@@ -2014,7 +2014,7 @@
       "manualBoxSize": true,
       "boxWidthScale": 0.5431619786614937,
       "boxHeightScale": 0.051512165867032216,
-      "zIndex": 329,
+      "zIndex": 0,
       "createdAt": "2026-12-09T17:22:26.417Z"
     },
     {
@@ -2037,7 +2037,7 @@
       "manualBoxSize": true,
       "boxWidthScale": 0.1547193258971872,
       "boxHeightScale": 0.18993638622344072,
-      "zIndex": 581,
+      "zIndex": 1,
       "createdAt": "2026-12-09T17:26:39.624Z"
     }
   ],
