@@ -6,10 +6,16 @@
 > [!rem] Remark. To construct a realization, begin with a realization of the last reduced sequence, then reverse each reduction by adding a vertex adjacent to the vertices corresponding to the reduced entries. Ties can give different outcomes. Some realizations, such as $2P_{3}$, do not arise from this construction.
 
 ###### Examples.
-> [!eg] Ex. 1: The reductions for $(8,8,7,6,6,4,4,3,2)$ pass through $(7,6,5,5,3,3,2,1)$, $(5,4,4,2,2,1,0)$, $(3,3,1,1,0,0)$, and $(2,0,0,0,0)$. The next reduction has negative terms.
+> [!eg] Ex. 1: The reductions for $(8,8,7,6,6,4,4,3,2)$ pass through $(7,6,5,5,3,3,2,1)$, $(5,4,4,2,2,1,0)$, $(3,3,1,1,0,0)$, and $(2,0,0,0,0)$, the next reduction has negative terms. So it is not graphic.
 
 > [!eg] Ex. 2: The sequence $(4,4,3,3,3,3,2,1,1)$ reduces to $(3,3,2,2,2,2,1,1)$, then $(2,2,2,1,1,1,1)$, then six ones, realized by $3K_{2}$. Reversing the construction first gives $P_{5}\cup K_{2}$ and then gives the two larger graphs in the figure.
 > ![Four stages of a degree sequence realization](../_attachments/math341-ch23-havel-hakimi.png)
+
+> [!eg] Ex. 3: Suggested exercise. Final result {unresolved}. See [Exercise 44 (Havel–Hakimi Reduction One)](Exercises/Exercise%2044%20%28Havel%E2%80%93Hakimi%20Reduction%20One%29.md).
+
+> [!eg] Ex. 4: Suggested exercise. Final result {unresolved}. See [Exercise 45 (Havel–Hakimi Reduction Two)](Exercises/Exercise%2045%20%28Havel%E2%80%93Hakimi%20Reduction%20Two%29.md).
+
+> [!eg] Ex. 5: Suggested exercise. Final result {unresolved}. See [Exercise 46 (Even Degree Sum in Havel–Hakimi)](Exercises/Exercise%2046%20%28Even%20Degree%20Sum%20in%20Havel%E2%80%93Hakimi%29.md).
 
 ###### Proof.
 > [!pf] *Proof.* ($\Leftarrow$) Add a vertex adjacent to the vertices corresponding to the terms that were decreased.

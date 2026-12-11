@@ -9,9 +9,9 @@ Bounding treewidth makes many otherwise intractable graph problems tractable. Th
 ###### Dependencies.
 - [Definition 35 (Trees and Forests)](../Chapter%202/Definition%2035%20%28Trees%20and%20Forests%29.md)
 - [Definition 63 (Degeneracy and Deletion Sequences)](Definition%2063%20%28Degeneracy%20and%20Deletion%20Sequences%29.md)
-- [Definition 67 (K-Trees)](Definition%2067%20%28K-Trees%29.md)
+- [Definition 67*** (K-Trees)](Definition%2067***%20(K-Trees).md)
 - [Theorem 34 (Partial Two-Tree Characterization)](Theorem%2034%20%28Partial%20Two-Tree%20Characterization%29.md)
-- Graph Minor Theorem {unresolved}
+- [Theorem 56 (Graph Minor Theorem)](../Chapter%205/Theorem%2056%20%28Graph%20Minor%20Theorem%29.md)
 
 ###### References.
 [1] Bickle, A. (2020). *Fundamentals of graph theory*. American Mathematical Society. (p. 87 (104)). Source definition 3.50.

@@ -4,6 +4,7 @@
 > (1) Adjoin a path of length at least two with new internal vertices, identifying its endpoints with distinct vertices of one existing graph or with one vertex in each of two existing graphs.  
 > (2) Adjoin a cycle by identifying one of its vertices with a vertex of an existing graph, or by adding a single edge joining the new cycle to the existing graph.
 
+![[Pasted image 20261211223109.png]]
 ###### Examples.
 > [!eg] Ex. 1: The figure shows the path and cycle operations.
 > ![Path and cycle operations for connected two-monocore graphs](../_attachments/math341-ch23-monocore.png)

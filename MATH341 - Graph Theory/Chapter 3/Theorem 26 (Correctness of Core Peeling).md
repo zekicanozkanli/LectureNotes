@@ -1,6 +1,8 @@
 
 > [!thm] [Theorem 26 (Correctness of Core Peeling)](Theorem%2026%20%28Correctness%20of%20Core%20Peeling%29.md): Repeated deletion of vertices of current degree less than $k$ leaves exactly the $k$-core. If all vertices are deleted, no $k$-core exists.
 
+*Remark.* k-core'u bulmak için derecesi k'den küçük köşeleri silmek yeterli.
+
 > [!rem] Remark. The source gives an $O(n^{2})$ adjacency-matrix implementation and cites the $O(m)$ edge-list implementation of Batagelj and Zaveršnik.
 
 ###### Proof.

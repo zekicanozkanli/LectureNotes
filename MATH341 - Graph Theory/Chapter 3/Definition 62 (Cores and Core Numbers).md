@@ -10,6 +10,8 @@ A core models a subgroup of a social network in which every member has at least 
 > [!eg] Ex. 1: The illustrated graph is its own $0$-core. The figure shows its nested $1$-, $2$-, and $3$-cores.
 > ![A graph and its nested cores](../_attachments/math341-ch23-cores.png)
 
+> [!eg] Ex. 2: Suggested exercise. Final result {unresolved}. See [Exercise 47 (Uniqueness of Cores)](Exercises/Exercise%2047%20%28Uniqueness%20of%20Cores%29.md).
+
 ###### Dependencies.
 - [Definition 10 (Degree Sequence And Regularity)](../Chapter%201/Definition%2010%20%28Degree%20Sequence%20And%20Regularity%29.md)
 - [Definition 14 (Subgraphs And Induced Subgraphs)](../Chapter%201/Definition%2014%20%28Subgraphs%20And%20Induced%20Subgraphs%29.md)

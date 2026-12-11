@@ -8,7 +8,7 @@
 
 ###### Dependencies.
 - [Theorem 28 (Size of Maximal Degenerate Graphs)](Theorem%2028%20%28Size%20of%20Maximal%20Degenerate%20Graphs%29.md)
-- [Definition 67 (K-Trees)](Definition%2067%20%28K-Trees%29.md)
+- [Definition 67*** (K-Trees)](Definition%2067***%20(K-Trees).md)
 - [Definition 21 (Subdivision)](../Chapter%201/Definition%2021%20%28Subdivision%29.md)
 
 ###### References.
